@@ -1,0 +1,200 @@
+[  132.084031] llama-server[2309]: [35687] load_hparams: more info: https://github.com/ggml-org/llama.cpp/issues/16842
+[  132.084031] llama-server[2309]: [35687]
+[  132.084031] llama-server[2309]: [35687] load_hparams: projector:          qwen3vl_merger
+[  132.084031] llama-server[2309]: [35687] load_hparams: n_embd:             1024
+[  132.084031] llama-server[2309]: [35687] load_hparams: n_head:             16
+[  132.084031] llama-server[2309]: [35687] load_hparams: n_ff:               4096
+[  132.084031] llama-server[2309]: [35687] load_hparams: n_layer:            24
+[  132.084031] llama-server[2309]: [35687] load_hparams: ffn_op:             gelu
+[  132.084031] llama-server[2309]: [35687] load_hparams: projection_dim:     2560
+[  132.084031] llama-server[2309]: [35687]
+[  132.084031] llama-server[2309]: [35687] --- vision hparams ---
+[  132.084031] llama-server[2309]: [35687] load_hparams: image_size:         768
+[  132.084031] llama-server[2309]: [35687] load_hparams: patch_size:         16
+[  132.084031] llama-server[2309]: [35687] load_hparams: has_llava_proj:     0
+[  132.084031] llama-server[2309]: [35687] load_hparams: minicpmv_version:   0
+[  132.084031] llama-server[2309]: [35687] load_hparams: n_merge:            2
+[  132.084031] llama-server[2309]: [35687] load_hparams: n_wa_pattern: 0
+[  132.084031] llama-server[2309]: [35687] load_hparams: image_min_pixels:   8192
+[  132.084031] llama-server[2309]: [35687] load_hparams: image_max_pixels:   4194304
+[  132.084031] llama-server[2309]: [35687]
+[  132.084031] llama-server[2309]: [35687] load_hparams: model size:         641.26 MiB
+[  132.084031] llama-server[2309]: [35687] load_hparams: metadata size:      0.10 MiB
+[  132.496133] llama-server[2309]: [35687] warmup: warmup with image size = 1472 x 1472
+[  132.496480] llama-server[2309]: [35687] alloc_compute_meta:        CPU compute buffer size =   223.30 MiB
+[  132.496535] llama-server[2309]: [35687] alloc_compute_meta: graph splits = 1, nodes = 736
+[  132.496583] llama-server[2309]: [35687] warmup: flash attention is enabled
+[  132.496616] llama-server[2309]: [35687] srv    load_model: loaded multimodal model, '/srv/ai/views/llama.cpp/Qwen3.5-4B-Q4_K_M/mmproj-F16.gguf'
+[  132.496677] llama-server[2309]: [35687] srv    load_model: initializing slots, n_slots = 4
+[  134.771121] llama-server[2309]: [35687] common_speculative_is_compat: the target context does not support partial sequence removal
+[  134.796434] llama-server[2309]: [35687] srv    load_model: speculative decoding not supported by this context
+[  134.799043] llama-server[2309]: [35687] slot   load_model: id  0 | task -1 | new slot, n_ctx = 16384
+[  134.799043] llama-server[2309]: [35687] slot   load_model: id  1 | task -1 | new slot, n_ctx = 16384
+[  134.799043] llama-server[2309]: [35687] slot   load_model: id  2 | task -1 | new slot, n_ctx = 16384
+[  134.799043] llama-server[2309]: [35687] slot   load_model: id  3 | task -1 | new slot, n_ctx = 16384
+[  134.799043] llama-server[2309]: [35687] srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+[  134.799043] llama-server[2309]: [35687] srv    load_model: use `--cache-ram 0` to disable the prompt cache
+[  134.799043] llama-server[2309]: [35687] srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+[  134.799043] llama-server[2309]: [35687] srv          init: init: idle slots will be saved to prompt cache and cleared upon starting a new task
+[  134.815033] llama-server[2309]: [35687] init: chat template, example_format: '<|im_start|>system
+[  134.815033] llama-server[2309]: [35687] You are a helpful assistant<|im_end|>
+[  134.815033] llama-server[2309]: [35687] <|im_start|>user
+[  134.815033] llama-server[2309]: [35687] Hello<|im_end|>
+[  134.815033] llama-server[2309]: [35687] <|im_start|>assistant
+[  134.815033] llama-server[2309]: [35687] Hi there<|im_end|>
+[  134.815033] llama-server[2309]: [35687] <|im_start|>user
+[  134.815033] llama-server[2309]: [35687] How are you?<|im_end|>
+[  134.815033] llama-server[2309]: [35687] <|im_start|>assistant
+[  134.815033] llama-server[2309]: [35687] <think>
+[  134.815033] llama-server[2309]: [35687] '
+[  134.828103] llama-server[2309]: [35687] srv          init: init: chat template, thinking = 1
+[  134.828198] llama-server[2309]: [35687] main: model loaded
+[  134.828198] llama-server[2309]: [35687] main: server is listening on http://127.0.0.1:35687
+[  134.828198] llama-server[2309]: [35687] main: starting the main loop...
+[  134.829036] llama-server[2309]: [35687] cmd_child_to_router:ready
+[  134.830029] llama-server[2309]: srv  proxy_reques: proxying request to model Qwen3.5-4B-Q4_K_M on port 35687
+[  134.830029] llama-server[2309]: [35687] srv  update_slots: all slots are idle
+[  134.830029] llama-server[2309]: [35687] srv    operator(): child server monitoring thread started, waiting for EOF on stdin...
+[  134.865175] llama-server[2309]: [35687] srv  params_from_: Chat format: peg-native
+[  134.868476] llama-server[2309]: [35687] slot get_availabl: id  3 | task -1 | selected slot by LRU, t_last = -1
+[  134.868476] llama-server[2309]: [35687] srv  get_availabl: updating prompt cache
+[  134.868476] llama-server[2309]: [35687] srv          load:  - looking for better prompt, base f_keep = -1.000, sim = 0.000
+[  134.868476] llama-server[2309]: [35687] srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 16384 tokens, 8589934592 est)
+[  134.868476] llama-server[2309]: [35687] srv  get_availabl: prompt cache update took 0.01 ms
+[  134.868902] llama-server[2309]: [35687] slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist
+[  134.868902] llama-server[2309]: [35687] slot launch_slot_: id  3 | task 0 | processing task, is_child = 0
+[  134.868902] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | new prompt, n_ctx_slot = 16384, n_keep = 0, task.n_tokens = 3219
+[  134.868902] llama-server[2309]: [35687] srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  134.869644] llama-server[2309]: srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  134.869644] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | n_tokens = 0, memory_seq_rm [0, end)
+[  134.869644] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 512, batch.n_tokens = 512, progress = 0.159056
+[  155.850422] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | n_tokens = 512, memory_seq_rm [512, end)
+[  155.850962] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 1024, batch.n_tokens = 512, progress = 0.318111
+[  178.774611] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | n_tokens = 1024, memory_seq_rm [1024, end)
+[  178.774993] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 1536, batch.n_tokens = 512, progress = 0.477167
+[  204.650980] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | n_tokens = 1536, memory_seq_rm [1536, end)
+[  204.651554] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 2048, batch.n_tokens = 512, progress = 0.636222
+[  233.175085] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | n_tokens = 2048, memory_seq_rm [2048, end)
+[  233.175494] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 2560, batch.n_tokens = 512, progress = 0.795278
+[  265.151216] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | n_tokens = 2560, memory_seq_rm [2560, end)
+[  265.153026] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 2707, batch.n_tokens = 147, progress = 0.840944
+[  276.863646] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | n_tokens = 2707, memory_seq_rm [2707, end)
+[  276.868665] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 3215, batch.n_tokens = 508, progress = 0.998757
+[  276.920387] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | created context checkpoint 1 of 32 (pos_min = 2706, pos_max = 2706, n_tokens = 2707, size = 50.251 MiB)
+[  312.529254] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | n_tokens = 3215, memory_seq_rm [3215, end)
+[  312.530358] llama-server[2309]: [35687] slot init_sampler: id  3 | task 0 | init sampler, took 0.56 ms, tokens: text = 3219, total = 3219
+[  312.530422] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | prompt processing done, n_tokens = 3219, batch.n_tokens = 4
+[  312.574193] llama-server[2309]: [35687] slot update_slots: id  3 | task 0 | created context checkpoint 2 of 32 (pos_min = 3214, pos_max = 3214, n_tokens = 3215, size = 50.251 MiB)
+[  435.188136] llama-server[2309]: [35687] slot print_timing: id  3 | task 0 |
+[  435.188530] llama-server[2309]: [35687] prompt eval time =  179464.38 ms /  3219 tokens (   55.75 ms per token,    17.94 tokens per second)
+[  435.188530] llama-server[2309]: [35687]        eval time =  120854.26 ms /    99 tokens ( 1220.75 ms per token,     0.82 tokens per second)
+[  435.188530] llama-server[2309]: [35687]       total time =  300318.64 ms /  3318 tokens
+[  435.192978] llama-server[2309]: [35687] slot      release: id  3 | task 0 | stop processing: n_tokens = 3317, truncated = 0
+[  435.193111] llama-server[2309]: [35687] srv  update_slots: all slots are idle
+[  435.202078] llama-server[2309]: srv  proxy_reques: proxying request to model Qwen3.5-4B-Q4_K_M on port 35687
+[  435.238890] llama-server[2309]: [35687] srv  params_from_: Chat format: peg-native
+[  435.242058] llama-server[2309]: srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  435.243061] llama-server[2309]: [35687] slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.980 (> 0.100 thold), f_keep = 1.000
+[  435.243097] llama-server[2309]: [35687] slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist
+[  435.243097] llama-server[2309]: [35687] slot launch_slot_: id  3 | task 107 | processing task, is_child = 0
+[  435.243130] llama-server[2309]: [35687] slot update_slots: id  3 | task 107 | new prompt, n_ctx_slot = 16384, n_keep = 0, task.n_tokens = 3385
+[  435.243130] llama-server[2309]: [35687] slot update_slots: id  3 | task 107 | n_tokens = 3317, memory_seq_rm [3317, end)
+[  435.243130] llama-server[2309]: [35687] slot update_slots: id  3 | task 107 | prompt processing progress, n_tokens = 3381, batch.n_tokens = 64, progress = 0.998818
+[  435.243181] llama-server[2309]: [35687] srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  435.286120] llama-server[2309]: [35687] slot update_slots: id  3 | task 107 | created context checkpoint 3 of 32 (pos_min = 3316, pos_max = 3316, n_tokens = 3317, size = 50.251 MiB)
+[  441.570275] llama-server[2309]: [35687] slot update_slots: id  3 | task 107 | n_tokens = 3381, memory_seq_rm [3381, end)
+[  441.571263] llama-server[2309]: [35687] slot init_sampler: id  3 | task 107 | init sampler, took 0.52 ms, tokens: text = 3385, total = 3385
+[  441.571345] llama-server[2309]: [35687] slot update_slots: id  3 | task 107 | prompt processing done, n_tokens = 3385, batch.n_tokens = 4
+[  487.268407] llama-server[2309]: [35687] slot print_timing: id  3 | task 107 |
+[  487.268841] llama-server[2309]: [35687] prompt eval time =    8438.32 ms /    68 tokens (  124.09 ms per token,     8.06 tokens per second)
+[  487.268868] llama-server[2309]: [35687]        eval time =   43588.23 ms /    32 tokens ( 1362.13 ms per token,     0.73 tokens per second)
+[  487.268895] llama-server[2309]: [35687]       total time =   52026.55 ms /   100 tokens
+[  487.271111] llama-server[2309]: [35687] slot      release: id  3 | task 107 | stop processing: n_tokens = 3416, truncated = 0
+[  487.271202] llama-server[2309]: [35687] srv  update_slots: all slots are idle
+[  487.297955] jacksond[1440]: INFO jackson.engine: turn done in 361614 ms: local/Qwen3.5-4B-Q4_K_M, 6604+131 tokens
+[  493.979862] llama-server[2309]: srv  proxy_reques: proxying request to model Qwen3.5-4B-Q4_K_M on port 35687
+[  494.020087] llama-server[2309]: [35687] srv  params_from_: Chat format: peg-native
+[  494.024065] llama-server[2309]: [35687] slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.695 (> 0.100 thold), f_keep = 0.941
+[  494.025067] llama-server[2309]: [35687] slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist
+[  494.025067] llama-server[2309]: [35687] slot launch_slot_: id  3 | task 141 | processing task, is_child = 0
+[  494.025067] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | new prompt, n_ctx_slot = 16384, n_keep = 0, task.n_tokens = 4627
+[  494.025067] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | n_past = 3215, slot.prompt.tokens.size() = 3416, seq_id = 3, pos_min = 3415, n_swa = 0
+[  494.025067] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | Checking checkpoint with [3316, 3316] against 3215...
+[  494.025067] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | Checking checkpoint with [3214, 3214] against 3215...
+[  494.031066] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | restored context checkpoint (pos_min = 3214, pos_max = 3214, n_tokens = 3215, n_past = 3215, size = 50.251 MiB)
+[  494.031134] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | erased invalidated context checkpoint (pos_min = 3316, pos_max = 3316, n_tokens = 3317, n_swa = 0, pos_next = 3215, size = 50.251 MiB)
+[  494.032793] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | n_tokens = 3215, memory_seq_rm [3215, end)
+[  494.033033] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | prompt processing progress, n_tokens = 3727, batch.n_tokens = 512, progress = 0.805490
+[  494.033067] llama-server[2309]: [35687] srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  494.033167] llama-server[2309]: srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  530.989674] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | n_tokens = 3727, memory_seq_rm [3727, end)
+[  530.990140] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | prompt processing progress, n_tokens = 4115, batch.n_tokens = 388, progress = 0.889345
+[  561.387394] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | n_tokens = 4115, memory_seq_rm [4115, end)
+[  561.387766] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | prompt processing progress, n_tokens = 4623, batch.n_tokens = 508, progress = 0.999135
+[  561.427085] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | created context checkpoint 3 of 32 (pos_min = 4114, pos_max = 4114, n_tokens = 4115, size = 50.251 MiB)
+[  602.346513] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | n_tokens = 4623, memory_seq_rm [4623, end)
+[  602.347816] llama-server[2309]: [35687] slot init_sampler: id  3 | task 141 | init sampler, took 0.79 ms, tokens: text = 4627, total = 4627
+[  602.347887] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | prompt processing done, n_tokens = 4627, batch.n_tokens = 4
+[  602.395724] llama-server[2309]: [35687] slot update_slots: id  3 | task 141 | created context checkpoint 4 of 32 (pos_min = 4622, pos_max = 4622, n_tokens = 4623, size = 50.251 MiB)
+[  612.918575] dbus-daemon[1012]: [system] Activating via systemd: service name='org.opensuse.Snapper' unit='snapperd.service' requested by ':1.51' (uid=1000 pid=2428 comm="snapper --utc --jsonout -c root list --disable-use" label="unconfined")
+[  612.931154] systemd[1]: Starting snapperd.service - DBus interface for snapper...
+[  612.968169] dbus-daemon[1012]: [system] Successfully activated service 'org.opensuse.Snapper'
+[  612.968441] systemd[1]: Started snapperd.service - DBus interface for snapper.
+[  663.090793] chronyd[1055]: Selected source 91.189.91.112 (3.ntp.ubuntu.com)
+[  667.894059] llama-server[2309]: [35687] slot print_timing: id  3 | task 141 |
+[  667.894456] llama-server[2309]: [35687] prompt eval time =  110101.14 ms /  1412 tokens (   77.98 ms per token,    12.82 tokens per second)
+[  667.894477] llama-server[2309]: [35687]        eval time =   63768.78 ms /    50 tokens ( 1275.38 ms per token,     0.78 tokens per second)
+[  667.894494] llama-server[2309]: [35687]       total time =  173869.91 ms /  1462 tokens
+[  667.894574] jacksond[1440]: INFO jackson.engine: turn done in 173920 ms: local/Qwen3.5-4B-Q4_K_M, 4627+50 tokens
+[  667.898905] llama-server[2309]: [35687] slot      release: id  3 | task 141 | stop processing: n_tokens = 4676, truncated = 0
+[  667.898905] llama-server[2309]: [35687] srv  update_slots: all slots are idle
+[  673.035615] systemd[1]: snapperd.service: Deactivated successfully.
+[  674.150337] llama-server[2309]: srv  proxy_reques: proxying request to model Qwen3.5-4B-Q4_K_M on port 35687
+[  674.192706] llama-server[2309]: [35687] srv  params_from_: Chat format: peg-native
+[  674.194678] llama-server[2309]: [35687] slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.960 (> 0.100 thold), f_keep = 0.741
+[  674.195249] llama-server[2309]: [35687] slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist
+[  674.195287] llama-server[2309]: [35687] slot launch_slot_: id  3 | task 195 | processing task, is_child = 0
+[  674.195311] llama-server[2309]: [35687] slot update_slots: id  3 | task 195 | new prompt, n_ctx_slot = 16384, n_keep = 0, task.n_tokens = 3608
+[  674.195333] llama-server[2309]: [35687] slot update_slots: id  3 | task 195 | n_past = 3465, slot.prompt.tokens.size() = 4676, seq_id = 3, pos_min = 4675, n_swa = 0
+[  674.195356] llama-server[2309]: [35687] slot update_slots: id  3 | task 195 | Checking checkpoint with [4622, 4622] against 3465...
+[  674.195377] llama-server[2309]: [35687] slot update_slots: id  3 | task 195 | Checking checkpoint with [4114, 4114] against 3465...
+[  674.195406] llama-server[2309]: [35687] slot update_slots: id  3 | task 195 | Checking checkpoint with [3214, 3214] against 3465...
+[  674.206098] llama-server[2309]: [35687] slot update_slots: id  3 | task 195 | restored context checkpoint (pos_min = 3214, pos_max = 3214, n_tokens = 3215, n_past = 3215, size = 50.251 MiB)
+[  674.206232] llama-server[2309]: [35687] slot update_slots: id  3 | task 195 | erased invalidated context checkpoint (pos_min = 4114, pos_max = 4114, n_tokens = 4115, n_swa = 0, pos_next = 3215, size = 50.251 MiB)
+[  674.209599] llama-server[2309]: [35687] slot update_slots: id  3 | task 195 | erased invalidated context checkpoint (pos_min = 4622, pos_max = 4622, n_tokens = 4623, n_swa = 0, pos_next = 3215, size = 50.251 MiB)
+[  674.212087] llama-server[2309]: [35687] slot update_slots: id  3 | task 195 | n_tokens = 3215, memory_seq_rm [3215, end)
+[  674.214043] llama-server[2309]: [35687] slot update_slots: id  3 | task 195 | prompt processing progress, n_tokens = 3604, batch.n_tokens = 389, progress = 0.998891
+[  674.214470] llama-server[2309]: [35687] srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  674.216075] llama-server[2309]: srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  702.862371] llama-server[2309]: [35687] slot update_slots: id  3 | task 195 | n_tokens = 3604, memory_seq_rm [3604, end)
+[  702.863531] llama-server[2309]: [35687] slot init_sampler: id  3 | task 195 | init sampler, took 0.64 ms, tokens: text = 3608, total = 3608
+[  702.863589] llama-server[2309]: [35687] slot update_slots: id  3 | task 195 | prompt processing done, n_tokens = 3608, batch.n_tokens = 4
+[  702.905697] llama-server[2309]: [35687] slot update_slots: id  3 | task 195 | created context checkpoint 3 of 32 (pos_min = 3603, pos_max = 3603, n_tokens = 3604, size = 50.251 MiB)
+[  780.299346] llama-server[2309]: [35687] slot print_timing: id  3 | task 195 |
+[  780.299766] llama-server[2309]: [35687] prompt eval time =   30541.60 ms /   393 tokens (   77.71 ms per token,    12.87 tokens per second)
+[  780.299795] llama-server[2309]: [35687]        eval time =   75561.81 ms /    64 tokens ( 1180.65 ms per token,     0.85 tokens per second)
+[  780.299825] llama-server[2309]: [35687]       total time =  106103.40 ms /   457 tokens
+[  780.302707] llama-server[2309]: [35687] slot      release: id  3 | task 195 | stop processing: n_tokens = 3671, truncated = 0
+[  780.302797] llama-server[2309]: [35687] srv  update_slots: all slots are idle
+[  780.339697] llama-server[2309]: srv  proxy_reques: proxying request to model Qwen3.5-4B-Q4_K_M on port 35687
+[  780.376599] llama-server[2309]: [35687] srv  params_from_: Chat format: peg-native
+[  780.379479] llama-server[2309]: [35687] slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.995 (> 0.100 thold), f_keep = 1.000
+[  780.380286] llama-server[2309]: [35687] slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist
+[  780.380358] llama-server[2309]: [35687] slot launch_slot_: id  3 | task 261 | processing task, is_child = 0
+[  780.382216] llama-server[2309]: [35687] slot update_slots: id  3 | task 261 | new prompt, n_ctx_slot = 16384, n_keep = 0, task.n_tokens = 3691
+[  780.382216] llama-server[2309]: [35687] slot update_slots: id  3 | task 261 | n_tokens = 3671, memory_seq_rm [3671, end)
+[  780.382216] llama-server[2309]: [35687] slot update_slots: id  3 | task 261 | prompt processing progress, n_tokens = 3687, batch.n_tokens = 16, progress = 0.998916
+[  780.382430] llama-server[2309]: srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  780.382509] llama-server[2309]: [35687] srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  780.420499] llama-server[2309]: [35687] slot update_slots: id  3 | task 261 | created context checkpoint 4 of 32 (pos_min = 3670, pos_max = 3670, n_tokens = 3671, size = 50.251 MiB)
+[  783.168090] llama-server[2309]: [35687] slot update_slots: id  3 | task 261 | n_tokens = 3687, memory_seq_rm [3687, end)
+[  783.169182] llama-server[2309]: [35687] slot init_sampler: id  3 | task 261 | init sampler, took 0.62 ms, tokens: text = 3691, total = 3691
+[  783.169235] llama-server[2309]: [35687] slot update_slots: id  3 | task 261 | prompt processing done, n_tokens = 3691, batch.n_tokens = 4
+[  803.321659] jacksond[1440]: INFO jackson.engine: turn done in 129176 ms: local/Qwen3.5-4B-Q4_K_M, 7299+80 tokens
+[  803.324063] llama-server[2309]: [35687] slot print_timing: id  3 | task 261 |
+[  803.324498] llama-server[2309]: [35687] prompt eval time =    4227.92 ms /    20 tokens (  211.40 ms per token,     4.73 tokens per second)
+[  803.324551] llama-server[2309]: [35687]        eval time =   18711.35 ms /    16 tokens ( 1169.46 ms per token,     0.86 tokens per second)
+[  803.324579] llama-server[2309]: [35687]       total time =   22939.27 ms /    36 tokens
+[  803.324605] llama-server[2309]: [35687] slot      release: id  3 | task 261 | stop processing: n_tokens = 3706, truncated = 0
+[  803.324630] llama-server[2309]: [35687] srv  update_slots: all slots are idle
+[  808.176107] systemd[1256]: Started kitty-2478-0.scope - kitty child process: 2496 launched by: 2478.
