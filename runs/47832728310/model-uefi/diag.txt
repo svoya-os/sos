@@ -1,0 +1,493 @@
+SOS-GRUB platform=efi unicode=1 theme-fonts=1 lockdown= gfxmode=auto
+sos-vm-test.service
+SOS-MARK 8.37 agent-start
+[    8.344247] systemd[1]: Starting sos-live-user.service - SOS live session user groups...
+[    8.350197] systemd[1]: Started sos-vm-test.service - SOS VM test agent (serial milestones).
+[    8.410331] systemd[1]: sos-live-user.service: Deactivated successfully.
+[    8.410717] systemd[1]: Finished sos-live-user.service - SOS live session user groups.
+[    8.412736] systemd[1]: Starting greetd.service - Greeter daemon...
+[    8.436452] systemd[1]: Started greetd.service - Greeter daemon.
+SOS-MARK 8.50 network-online
+[    8.566374] greetd[1198]: pam_unix(greetd:session): session opened for user svoya(uid=1000) by svoya(uid=0)
+[    8.595441] systemd-logind[1020]: New session '1' of user 'svoya' with class 'user' and type 'tty'.
+[    8.624539] (systemd)[1242]: pam_unix(systemd-user:session): session opened for user svoya(uid=1000) by svoya(uid=0)
+[    8.625816] systemd-logind[1020]: New session '2' of user 'svoya' with class 'manager' and type 'unspecified'.
+[    8.781220] systemd[1]: Started session-1.scope - Session 1 of User svoya.
+[    8.822171] pipewire[1267]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.822427] pipewire[1267]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.822698] pipewire[1267]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.826892] greetd[1198]: gkr-pam: couldn't unlock the login keyring.
+[    8.861643] pipewire-pulse[1278]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.861940] pipewire-pulse[1278]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.862234] pipewire-pulse[1278]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.873955] wireplumber[1276]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.874258] wireplumber[1276]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.874485] wireplumber[1276]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.893990] wireplumber[1276]: m-snapd-permission-prompting: <WpAudioPermissionPrompting:0x61e6c34e2980> Failed to connect to snapd: No such file or directory
+[    9.026852] wireplumber[1276]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+SOS-MARK 9.43 greetd-active
+SOS-MARK 10.46 hyprland-running
+[   10.657104] systemd[1242]: Started hyprpolkitagent.service - Hyprland Polkit Authentication Agent.
+[   11.144077] xdg-desktop-portal-gtk[1461]: AT-SPI: Error retrieving accessibility bus address: org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files
+[   11.396307] /usr/libexec/xdg-desktop-portal[1427]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.RealtimeKit1 was not provided by any .service files
+[   11.396629] /usr/libexec/xdg-desktop-portal[1427]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.RealtimeKit1 was not provided by any .service files
+[   11.396999] /usr/libexec/xdg-desktop-portal[1427]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.RealtimeKit1 was not provided by any .service files
+[   11.410995] dbus-daemon[1265]: [session uid=1000 pid=1265 pidfd=5] Activating via systemd: service name='org.freedesktop.impl.portal.desktop.hyprland' unit='xdg-desktop-portal-hyprland.service' requested by ':1.22' (uid=1000 pid=1427 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+[   11.415295] systemd[1242]: Starting xdg-desktop-portal-hyprland.service - Portal service (Hyprland implementation)...
+[   11.431864] dbus-daemon[1265]: [session uid=1000 pid=1265 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.hyprland'
+[   11.432560] systemd[1242]: Started xdg-desktop-portal-hyprland.service - Portal service (Hyprland implementation).
+[   11.504272] hyprpolkitagent[1417]: qt.qpa.services: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for ''")
+[   11.619140] jacksond[1429]: INFO jackson.service: listening on /run/user/1000/svoya/jackson.sock
+[   11.799274] dbus-daemon[1009]: [system] Activating via systemd: service name='org.freedesktop.UPower' unit='upower.service' requested by ':1.32' (uid=1000 pid=1441 comm="quickshell -p /usr/share/svoya/shell" label="unconfined")
+SOS-MARK 16.55 desktop-ready
+SOS-DIAG begin ready
+## processes
+    PID USER     ELAPSED COMMAND
+      1 root          16 /sbin/init noprompt splash ---
+    649 root          11 /usr/lib/systemd/systemd-journald
+    698 systemd+      10 /usr/lib/systemd/systemd-resolved
+    702 root          10 /usr/lib/systemd/systemd-udevd
+    747 systemd+      10 /usr/lib/systemd/systemd-oomd
+   1007 root           8 /usr/libexec/accounts-daemon
+   1008 root           8 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+   1009 message+       8 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+   1015 root           8 /usr/lib/podman/netavark dhcp-proxy -a 30
+   1017 root           8 /usr/sbin/snapperd
+   1020 root           8 /usr/lib/systemd/systemd-logind
+   1023 root           8 /usr/libexec/udisks2/udisksd
+   1057 _chrony        8 /usr/sbin/chronyd -n -F 1
+   1061 _chrony        8 /usr/sbin/chronyd -n -F 1
+   1074 root           8 /usr/sbin/NetworkManager --no-daemon
+   1075 root           8 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+   1077 polkitd        8 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+   1087 root           8 /usr/lib/systemd/systemd-hostnamed
+   1115 root           8 /usr/libexec/nm-dispatcher
+   1138 root           8 /bin/bash /usr/lib/svoya/vm-test-agent
+   1162 root           8 /bin/bash /usr/lib/svoya/vm-test-agent
+   1165 root           8 journalctl -b -f -o short-monotonic --no-hostname --cursor-file=/run/sos-vm-test.journal-cursor
+   1190 root           8 /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+   1192 root           8 /usr/libexec/power-profiles-daemon
+   1194 root           8 /usr/sbin/greetd --config /etc/svoya/greetd-live.toml
+   1198 root           8 /usr/sbin/greetd --session-worker 11
+   1242 svoya          7 /usr/lib/systemd/systemd --user
+   1246 svoya          7 (sd-pam)
+   1265 svoya          7 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+   1267 svoya          7 /usr/bin/pipewire
+   1269 svoya          7 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+   1275 svoya          7 /usr/bin/mpris-proxy
+   1276 svoya          7 /usr/bin/wireplumber
+   1277 svoya          7 /usr/bin/pipewire -c filter-chain.conf
+   1278 svoya          7 /usr/bin/pipewire-pulse
+   1279 svoya          7 start-hyprland -- --config /usr/share/svoya/hypr/hyprland.conf
+   1343 svoya          7 /usr/libexec/dconf-service
+   1371 svoya          6 Hyprland --watchdog-fd 4 --config /usr/share/svoya/hypr/hyprland.conf
+   1409 svoya          5 /bin/sh -c sh -c 'command -v cliphist >/dev/null 2>&1 && exec wl-paste --type text --watch cliphist store'
+   1411 svoya          5 /bin/sh -c sh -c 'command -v cliphist >/dev/null 2>&1 && exec wl-paste --type image --watch cliphist store'
+   1412 svoya          5 wl-paste --type text --watch cliphist store
+   1415 svoya          5 wl-paste --type image --watch cliphist store
+   1417 svoya          5 /usr/libexec/hyprpolkitagent
+   1427 svoya          5 /usr/libexec/xdg-desktop-portal
+   1429 svoya          5 /usr/bin/python3 /usr/lib/svoya/jacksond
+   1431 svoya          5 /bin/bash /usr/lib/svoya/shell-run /usr/share/svoya/shell
+   1434 svoya          5 sh -c  for _ in $(seq 1 30); do     busctl --user status org.freedesktop.Notifications >/dev/null 2>&1 && break     sleep 1 done a=$(notify-send -a "$1" -i sos -t 20000 -A install="$4" "$2" "$3") || exit 0 [ "$a" = install ] && exec "$5" exit 0  sh Jackson Live session Yo, buddy! This is a live session: whatever you do is gone after a reboot. Like it? Put SOS on your disk. Install SOS /usr/bin/sos-install
+   1441 svoya          5 quickshell -p /usr/share/svoya/shell
+   1442 svoya          5 /usr/libexec/xdg-permission-store
+   1449 svoya          5 /usr/libexec/xdg-document-portal
+   1457 root           5 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+   1461 svoya          5 /usr/libexec/xdg-desktop-portal-gtk
+   1471 svoya          5 Xwayland :0 -rootless -core -listenfd 57 -listenfd 58 -displayfd 85 -wm 82
+   1502 svoya          5 /usr/libexec/gvfsd
+   1519 svoya          5 /usr/libexec/xdg-desktop-portal-hyprland
+   1537 root           4 /usr/libexec/upowerd
+   1549 svoya          4 /usr/bin/python3 -I /usr/bin/sos status --json --watch 2
+   1571 svoya          3 /usr/bin/systemd-inhibit --what=sleep --mode=delay --who=SOS Shell --why=Lock the screen before sleep sleep infinity
+   1572 svoya          3 /usr/bin/gdbus monitor --system --dest org.freedesktop.login1
+   1575 svoya          3 /usr/bin/sh -c bluetoothctl show 2>/dev/null; echo @connected; bluetoothctl devices Connected 2>/dev/null sh
+   1577 svoya          3 bluetoothctl show
+   1579 svoya          3 /usr/bin/nmcli monitor
+   1609 svoya          3 sleep infinity
+   1633 svoya          3 notify-send -a Jackson -i sos -t 20000 -A install=Install SOS Live session Yo, buddy! This is a live session: whatever you do is gone after a reboot. Like it? Put SOS on your disk.
+   1694 root           0 tail -n 70
+## sessions
+1 1000 svoya seat0 1198 user    tty7 no -
+2 1000 svoya -     1242 manager -    no -
+## failed system units
+## drm
+BOOT_IMAGE=/casper/vmlinuz boot=casper hostname=sos username=svoya locale=en_US.UTF-8 fsck.mode=skip noprompt plymouth.nolog console=ttyS0,115200 console=tty1 systemd.show_status=1 systemd.mask=serial-getty@ttyS0.service sos.vmtest=1 sysrq_always_enabled quiet splash ---
+total 0
+drwxr-xr-x  3 root root        100 Dec  7 14:02 .
+drwxr-xr-x 19 root root       4060 Dec  7 14:02 ..
+drwxr-xr-x  2 root root         80 Dec  7 14:02 by-path
+crw-rw----+ 1 root video  226,   1 Dec  7 14:02 card1
+crw-rw----+ 1 root render 226, 128 Dec  7 14:02 renderD128
+/sys/class/drm/card1-Virtual-1: connected
+/sys/class/drm/card1: virtio-pci
+## Hyprland rendering: 
+## network (NetworkManager devices, addresses, DNS, netplan)
+enp0s1:ethernet:connected:Wired connection 1
+lo:loopback:connected (externally):lo
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s1           UP             10.0.2.15/24 fec0::9a98:cb60:c84c:1c33/64 fec0::820d:4626:8a2d:b221/64 fe80::a93c:59f7:b0fa:ed99/64 
+Global:
+Link 2 (enp0s1): 10.0.2.3
+/etc/netplan:
+total 0
+drwxr-xr-x 2 root root  50 Nov  6 13:54 .
+drwxr-xr-x 1 root root 600 Dec  7 14:02 ..
+-rw------- 1 root root 402 Nov  6 13:54 01-network-manager-all.yaml
+
+/run/NetworkManager/conf.d:
+total 0
+drwxr-xr-x 2 root root  60 Dec  7 14:02 .
+drwxr-xr-x 5 root root 140 Dec  7 14:02 ..
+-rw-r--r-- 1 root root   0 Dec  7 14:02 10-globally-managed-devices.conf
+## apparmor (user namespaces)
+apparmor.service: inactive; enabled: Y
+kernel.apparmor_restrict_unprivileged_userns = 0
+kernel.unprivileged_userns_clone = 1
+profiles loaded: 0
+/etc/apparmor.d: 153 files; bwrap-userns-restrict flatpak podman steam unprivileged_userns 
+apparmor.service - Load AppArmor profiles skipped, unmet condition check ConditionPathExists=!/rofs/etc/apparmor.d
+## identity (console welcome: /etc/update-motd.d/00-header)
+-rw-r--r-- 1 root root 123 Nov  6 13:54 /etc/lsb-release
+lrwxrwxrwx 1 root root  21 Aug 24 10:33 /etc/os-release -> ../usr/lib/os-release
+-rw-r--r-- 1 root root 751 Nov  6 13:54 /usr/lib/os-release
+/etc/lsb-release:DISTRIB_DESCRIPTION="SOS 26.10 «Первый сигнал»"
+22:[ -r /etc/lsb-release ] && . /etc/lsb-release
+24:if [ -z "$DISTRIB_DESCRIPTION" ] && [ -x /usr/bin/lsb_release ]; then
+25:	# Fall back to using the very slow lsb_release utility
+26:	DISTRIB_DESCRIPTION=$(lsb_release -s -d)
+29:printf "Welcome to %s (%s %s %s)\n" "$DISTRIB_DESCRIPTION" "$(uname -o)" "$(uname -r)" "$(uname -m)"
+Welcome to SOS 26.10 «Первый сигнал» (GNU/Linux 7.0.0-31-generic x86_64)
+## greetd
+[    8.412736] sos systemd[1]: Starting greetd.service - Greeter daemon...
+[    8.436452] sos systemd[1]: Started greetd.service - Greeter daemon.
+[    8.566374] sos greetd[1198]: pam_unix(greetd:session): session opened for user svoya(uid=1000) by svoya(uid=0)
+[    8.826892] sos greetd[1198]: gkr-pam: couldn't unlock the login keyring.
+## user svoya: warnings and errors
+[    8.822171] sos pipewire[1267]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.822187] sos pipewire[1267]: mod.rt: RTKit does not give us MaxRealtimePriority, using 1
+[    8.822427] sos pipewire[1267]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.822434] sos pipewire[1267]: mod.rt: RTKit does not give us MinNiceLevel, using 0
+[    8.822698] sos pipewire[1267]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.822717] sos pipewire[1267]: mod.rt: RTKit does not give us RTTimeUSecMax, using -1
+[    8.861643] sos pipewire-pulse[1278]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.861687] sos pipewire-pulse[1278]: mod.rt: RTKit does not give us MaxRealtimePriority, using 1
+[    8.861940] sos pipewire-pulse[1278]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.861947] sos pipewire-pulse[1278]: mod.rt: RTKit does not give us MinNiceLevel, using 0
+[    8.862234] sos pipewire-pulse[1278]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.862240] sos pipewire-pulse[1278]: mod.rt: RTKit does not give us RTTimeUSecMax, using -1
+[    8.873955] sos wireplumber[1276]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.873967] sos wireplumber[1276]: mod.rt: RTKit does not give us MaxRealtimePriority, using 1
+[    8.874258] sos wireplumber[1276]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.874266] sos wireplumber[1276]: mod.rt: RTKit does not give us MinNiceLevel, using 0
+[    8.874485] sos wireplumber[1276]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[    8.874494] sos wireplumber[1276]: mod.rt: RTKit does not give us RTTimeUSecMax, using -1
+[    8.893990] sos wireplumber[1276]: m-snapd-permission-prompting: <WpAudioPermissionPrompting:0x61e6c34e2980> Failed to connect to snapd: No such file or directory
+[    9.026852] sos wireplumber[1276]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+[    9.028291] sos wireplumber[1276]: spa.bluez5: BlueZ system service is not available
+[   11.144077] sos xdg-desktop-portal-gtk[1461]: AT-SPI: Error retrieving accessibility bus address: org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files
+[   11.396307] sos /usr/libexec/xdg-desktop-portal[1427]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.RealtimeKit1 was not provided by any .service files
+[   11.396629] sos /usr/libexec/xdg-desktop-portal[1427]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.RealtimeKit1 was not provided by any .service files
+[   11.396999] sos /usr/libexec/xdg-desktop-portal[1427]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.RealtimeKit1 was not provided by any .service files
+## /home/svoya/.local/state/svoya/session.log (tail)
+2026-12-07T14:02:32Z theme: ok graphite (sun)
+2026-12-07T14:02:32Z environment: ok WAYLAND_DISPLAY HYPRLAND_INSTANCE_SIGNATURE XDG_CURRENT_DESKTOP DISPLAY LANG
+2026-12-07T14:02:32Z jacksond: ok 
+2026-12-07T14:02:32Z shell: ok /usr/share/svoya/shell
+2026-12-07T14:02:32Z first-run: ok skipped (live session)
+2026-12-07T14:02:32Z skills: ok /home/svoya/.local/share/svoya/jackson/skills
+## /run/user/1000/sos-shell.log (tail)
+== 2026-12-07T14:02:31+00:00 quickshell -p /usr/share/svoya/shell
+  INFO: Launching config: "/usr/share/svoya/shell/shell.qml"
+  INFO: Shell ID: "8c389016dbc96c03c71f677019a4a1db" Path ID "8c389016dbc96c03c71f677019a4a1db"
+  INFO: Saving logs to "/run/user/1000/quickshell/by-id/1417ohopt/log.qslog"
+libEGL warning: egl: failed to create dri2 screen
+libEGL warning: egl: failed to create dri2 screen
+  INFO: Configuration Loaded
+  WARN qt.svg.draw: The requested buffer size is too big, ignoring
+  WARN qt.qpa.services: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'sos.shell'")
+  WARN qt.qpa.services: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'sos.shell'")
+## /home/svoya/.local/state/svoya/hyprland.log (896 lines: renderer, errors, the end)
+== SOS session 2026-12-07T14:02:30+00:00 (config /usr/share/svoya/hypr/hyprland.conf)
+DEBUG ]: User-specified config location: '/usr/share/svoya/hypr/hyprland.conf'
+Welcome to Hyprland!
+67:DEBUG from aquamarine ]: [libseat] [libseat/libseat.c:76] Backend 'seatd' failed to open seat, skipping
+69:DEBUG from aquamarine ]: drm: Enumerated device /sys/devices/pci0000:00/0000:00:02.0/drm/card1
+71:DEBUG from aquamarine ]: drm: Found 1 GPUs
+72:DEBUG from aquamarine ]: drm: Starting backend for /dev/dri/card1, with driver virtio_gpu
+73:DEBUG from aquamarine ]: drm: Registered gpu /dev/dri/card1
+74:DEBUG from aquamarine ]: drm: Atomic supported, using atomic for modesetting
+75:DEBUG from aquamarine ]: drm: drmProps.supportsAsyncCommit: false
+76:DEBUG from aquamarine ]: drm: drmProps.supportsAddFb2Modifiers: false
+77:DEBUG from aquamarine ]: drm: drmProps.supportsTimelines: true
+78:DEBUG from aquamarine ]: drm: found 1 CRTCs
+79:DEBUG from aquamarine ]: drm: found 1 planes
+80:DEBUG from aquamarine ]: drm: Plane 34 has type 1
+81:DEBUG from aquamarine ]: drm: Plane 34 has 1 formats
+82:DEBUG from aquamarine ]: drm: Basic init pass for gpu /dev/dri/card1
+83:DEBUG from aquamarine ]: drm: Scanning connectors for /dev/dri/card1
+84:DEBUG from aquamarine ]: drm: Scanning connector id 39
+85:DEBUG from aquamarine ]: drm: Initializing connector id 39
+86:DEBUG from aquamarine ]: drm: Connector gets name Virtual-1
+87:DEBUG from aquamarine ]: drm: Connector 39 connection state: 1
+88:DEBUG from aquamarine ]: drm: Rechecking CRTCs
+89:DEBUG from aquamarine ]: drm: Skipping connector Virtual-1, has crtc 38 and is connected
+90:DEBUG from aquamarine ]: drm: slot 0 crtc 38 taken by Virtual-1, skipping
+91:DEBUG from aquamarine ]: drm: Connector Virtual-1 connected
+92:DEBUG from aquamarine ]: drm: Connecting connector Virtual-1, CRTC ID 38
+93:DEBUG from aquamarine ]: drm: Dumping detected modes:
+94:DEBUG from aquamarine ]: drm: Mode 0: 1440x900@75.00Hz  (preferred)
+95:DEBUG from aquamarine ]: drm: Mode 1: 5120x2160@50.00Hz 
+96:DEBUG from aquamarine ]: drm: Mode 2: 4096x2160@50.00Hz 
+97:DEBUG from aquamarine ]: drm: Mode 3: 3840x2160@60.00Hz 
+98:DEBUG from aquamarine ]: drm: Mode 4: 3840x2160@59.94Hz 
+99:DEBUG from aquamarine ]: drm: Mode 5: 3840x2160@50.00Hz 
+100:DEBUG from aquamarine ]: drm: Mode 6: 1920x1440@60.00Hz 
+101:DEBUG from aquamarine ]: drm: Mode 7: 2560x1080@50.00Hz 
+102:DEBUG from aquamarine ]: drm: Mode 8: 1856x1392@59.99Hz 
+103:DEBUG from aquamarine ]: drm: Mode 9: 1792x1344@60.00Hz 
+104:DEBUG from aquamarine ]: drm: Mode 10: 2048x1152@60.00Hz 
+105:DEBUG from aquamarine ]: drm: Mode 11: 1920x1200@59.88Hz 
+106:DEBUG from aquamarine ]: drm: Mode 12: 1920x1080@60.00Hz 
+107:DEBUG from aquamarine ]: drm: Mode 13: 1920x1080@50.00Hz 
+108:DEBUG from aquamarine ]: drm: Mode 14: 1600x1200@60.00Hz 
+109:DEBUG from aquamarine ]: drm: Mode 15: 1680x1050@59.95Hz 
+110:DEBUG from aquamarine ]: drm: Mode 16: 1400x1050@59.98Hz 
+111:DEBUG from aquamarine ]: drm: Mode 17: 1280x1024@60.02Hz 
+112:DEBUG from aquamarine ]: drm: Mode 18: 1440x900@59.89Hz 
+113:DEBUG from aquamarine ]: drm: Mode 19: 1280x960@60.00Hz 
+114:DEBUG from aquamarine ]: drm: Mode 20: 1360x768@60.02Hz 
+115:DEBUG from aquamarine ]: drm: Mode 21: 1280x768@59.87Hz 
+116:DEBUG from aquamarine ]: drm: Mode 22: 1024x768@60.00Hz 
+117:DEBUG from aquamarine ]: drm: Mode 23: 800x600@60.32Hz 
+118:DEBUG from aquamarine ]: drm: Mode 24: 640x480@60.00Hz 
+119:DEBUG from aquamarine ]: drm: Mode 25: 640x480@59.94Hz 
+120:DEBUG from aquamarine ]: drm: Physical size [Vector2D: x: 360, y: 220] (mm)
+121:DEBUG from aquamarine ]: drm: Description Red Hat, Inc. QEMU Monitor  (Virtual-1)
+122:DEBUG from aquamarine ]: drm: connector Virtual-1 crtc is incapable of vrr: props.vrr_capable -> 0, crtc->props.vrr_enabled -> 25
+123:DEBUG from aquamarine ]: drm: Explicit sync supported
+124:DEBUG from aquamarine ]: drm: connector Virtual-1 crtc doesn't support CTM
+125:DEBUG from aquamarine ]: drm: connector Virtual-1 crtc doesn't support HDR (0)
+126:DEBUG from aquamarine ]: drm: connector Virtual-1 crtc doesn't support Colorspace (0)
+127:DEBUG from aquamarine ]: drm: gpu /dev/dri/card1 becomes primary drm
+131:ERR from aquamarine ]: Wayland backend cannot start: wl_display_connect failed (is a wayland compositor running?)
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse-1, sens 0.00
+WARN ]: No rule found for Virtual-1, trying to use the first.
+DEBUG ]: Applying monitor rule for Virtual-1
+DEBUG ]: Monitor Virtual-1: requested preferred, using preferred mode 1440x900@75.00Hz
+DEBUG ]: output Virtual-1 succeeded basic test on format DRM_FORMAT_XRGB8888
+DEBUG from aquamarine ]: drm: Modesetting Virtual-1 with 1440x900@75.00Hz
+ERR from aquamarine ]: drm: Cannot commit when a page-flip is awaiting
+ERR ]: Couldn't commit output named Virtual-1
+DEBUG ]: Monitor Virtual-1 data dump: res 1440x900@75.00Hz, scale 1.00, transform 0, pos 0x0, 10b 0
+DEBUG ]: [CXDGOutputProtocol] updating all xdg_output heads
+WARN ]: FIXME: color management protocol is enabled and outputs changed, check preferred image description changes
+DEBUG ]: [CXDGOutputProtocol] updating all xdg_output heads
+WARN ]: No rule found for Virtual-1, trying to use the first.
+DEBUG ]: [CXDGOutputProtocol] updating all xdg_output heads
+DEBUG ]: arrangeMonitors: 1 to arrange
+DEBUG ]: arrangeMonitors: Virtual-1 auto [0, 0]
+DEBUG ]: arrangeMonitors: Virtual-1 xwayland [0, 0]
+DEBUG ]: [CXDGOutputProtocol] updating all xdg_output heads
+ERR ]: CConfigWatcher: got an event for wd 29 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 30 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 31 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 32 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 33 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 34 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 35 which we don't have?!
+DEBUG ]: Hyprctl: new connection from pid 1441
+DEBUG from aquamarine ]: drm: Modesetting Virtual-1 with 1440x900@75.00Hz
+DEBUG ]: Hyprctl: new connection from pid 1441
+DEBUG ]: Hyprctl: new connection from pid 1441
+DEBUG ]: Hyprctl: new connectio## /run/user/1000/hypr/dd220efe7b1e292415bd0ea7161f63df9c95bfd3_1796652150_2060436517/hyprland.log (renderer, errors, config, exec)
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: ApplyConfigToKeyboard for "at-translated-set-2-keyboard", hasconfig: 0
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: Applied config to mouse qemu-qemu-usb-tablet, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse-1, sens 0.00
+WARN ]: No rule found for Virtual-1, trying to use the first.
+ERR ]: Couldn't commit output named Virtual-1
+WARN ]: FIXME: color management protocol is enabled and outputs changed, check preferred image description changes
+WARN ]: No rule found for Virtual-1, trying to use the first.
+ERR ]: CConfigWatcher: got an event for wd 1 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 2 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 3 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 4 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 5 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 6 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 7 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 8 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 9 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 10 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 11 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 12 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 13 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 14 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 15 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 16 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 17 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 18 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 19 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 20 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 21 which we don't have?!
+DEBUG ]: CConfigManager: file /home/svoya/.config/hypr/svoya-shell.conf modified, reloading
+DEBUG ]: Using config: /usr/share/svoya/hypr/hyprland.conf
+DEBUG ]: ApplyConfigToKeyboard for "power-button", hasconfig: 0
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: ApplyConfigToKeyboard for "at-translated-set-2-keyboard", hasconfig: 0
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: Applied config to mouse qemu-qemu-usb-tablet, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse-1, sens 0.00
+WARN ]: No rule found for Virtual-1, trying to use the first.
+WARN ]: FIXME: color management protocol is enabled and outputs changed, check preferred image description changes
+WARN ]: No rule found for Virtual-1, trying to use the first.
+ERR ]: CConfigWatcher: got an event for wd 22 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 23 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 25 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 26 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 27 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 28 which we don't have?!
+DEBUG ]: Using config: /usr/share/svoya/hypr/hyprland.conf
+DEBUG ]: ApplyConfigToKeyboard for "power-button", hasconfig: 0
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: ApplyConfigToKeyboard for "at-translated-set-2-keyboard", hasconfig: 0
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: Applied config to mouse qemu-qemu-usb-tablet, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse-1, sens 0.00
+WARN ]: No rule found for Virtual-1, trying to use the first.
+ERR ]: Couldn't commit output named Virtual-1
+WARN ]: FIXME: color management protocol is enabled and outputs changed, check preferred image description changes
+SOS-DIAG end ready
+[   44.664886] pkexec[1811]: pam_unix(polkit-1:session): session opened for user root(uid=0) by svoya(uid=1000)
+[   44.666528] pkexec[1811]: svoya: Executing command [USER=root] [TTY=/dev/pts/0] [CWD=/home/svoya] [COMMAND=/usr/bin/sos modules add llm-local --yes --root-only]
+[   73.592979] sos-vm-test[2283]: SOS-STEP model-ready
+[  126.667191] systemd[1242]: Starting svoya-llm.service - Local LLM server (llama.cpp router over /srv/ai) — SOS...
+[  127.224474] systemd[1242]: Started svoya-llm.service - Local LLM server (llama.cpp router over /srv/ai) — SOS.
+[  127.482357] llama-server[2307]: srv   load_models: Loaded 0 cached model presets
+[  127.482357] llama-server[2307]: srv   load_models: Loaded 1 local model presets from /srv/ai/views/llama.cpp
+[  127.482357] llama-server[2307]: srv   load_models: Loaded 0 custom model presets from /srv/ai/views/llama.cpp/presets.ini
+[  127.482357] llama-server[2307]: srv   load_models: Available models (1) (*: custom preset)
+[  127.482357] llama-server[2307]: srv   load_models:     Qwen3.5-4B-Q4_K_M
+[  127.771872] llama-server[2307]: srv  ensure_model: model name=Qwen3.5-4B-Q4_K_M is not loaded, loading...
+[  127.771964] llama-server[2307]: srv          load: spawning server instance with name=Qwen3.5-4B-Q4_K_M on port 33845
+[  127.771964] llama-server[2307]: srv          load: spawning server instance with args:
+[  127.771964] llama-server[2307]: srv          load:   /usr/bin/llama-server
+[  127.771964] llama-server[2307]: srv          load:   --host
+[  127.772138] llama-server[2307]: srv          load:   127.0.0.1
+[  127.772138] llama-server[2307]: srv          load:   --jinja
+[  127.772138] llama-server[2307]: srv          load:   --offline
+[  127.772138] llama-server[2307]: srv          load:   --port
+[  127.772138] llama-server[2307]: srv          load:   33845
+[  127.772138] llama-server[2307]: srv          load:   --alias
+[  127.772138] llama-server[2307]: srv          load:   Qwen3.5-4B-Q4_K_M
+[  127.772138] llama-server[2307]: srv          load:   --batch-size
+[  127.772138] llama-server[2307]: srv          load:   512
+[  127.772138] llama-server[2307]: srv          load:   --model
+[  127.772138] llama-server[2307]: srv          load:   /srv/ai/views/llama.cpp/Qwen3.5-4B-Q4_K_M/Qwen3.5-4B-Q4_K_M.gguf
+[  127.772138] llama-server[2307]: srv          load:   --mmproj
+[  127.772138] llama-server[2307]: srv          load:   /srv/ai/views/llama.cpp/Qwen3.5-4B-Q4_K_M/mmproj-F16.gguf
+[  127.772426] llama-server[2307]: srv  ensure_model: waiting until model name=Qwen3.5-4B-Q4_K_M is fully loaded...
+[  127.835046] llama-server[2307]: [33845] srv    load_model: loading model '/srv/ai/views/llama.cpp/Qwen3.5-4B-Q4_K_M/Qwen3.5-4B-Q4_K_M.gguf'
+[  131.023949] llama-server[2307]: [33845] llama_context: n_ctx         = 16384
+[  132.962596] llama-server[2307]: [33845] srv    load_model: loaded multimodal model, '/srv/ai/views/llama.cpp/Qwen3.5-4B-Q4_K_M/mmproj-F16.gguf'
+[  132.962660] llama-server[2307]: [33845] srv    load_model: initializing slots, n_slots = 4
+[  134.040768] llama-server[2307]: [33845] srv    load_model: speculative decoding not supported by this context
+[  134.040910] llama-server[2307]: [33845] slot   load_model: id  0 | task -1 | new slot, n_ctx = 16384
+[  134.040952] llama-server[2307]: [33845] slot   load_model: id  1 | task -1 | new slot, n_ctx = 16384
+[  134.040991] llama-server[2307]: [33845] slot   load_model: id  2 | task -1 | new slot, n_ctx = 16384
+[  134.041110] llama-server[2307]: [33845] slot   load_model: id  3 | task -1 | new slot, n_ctx = 16384
+[  134.041152] llama-server[2307]: [33845] srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+[  134.041190] llama-server[2307]: [33845] srv    load_model: use `--cache-ram 0` to disable the prompt cache
+[  134.041236] llama-server[2307]: [33845] srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+[  134.041279] llama-server[2307]: [33845] srv          init: init: idle slots will be saved to prompt cache and cleared upon starting a new task
+[  134.073923] llama-server[2307]: [33845] srv          init: init: chat template, thinking = 1
+[  134.074252] llama-server[2307]: [33845] srv  update_slots: all slots are idle
+[  134.074284] llama-server[2307]: [33845] srv    operator(): child server monitoring thread started, waiting for EOF on stdin...
+[  134.074475] llama-server[2307]: srv  proxy_reques: proxying request to model Qwen3.5-4B-Q4_K_M on port 33845
+[  134.109800] llama-server[2307]: [33845] srv  params_from_: Chat format: peg-native
+[  134.112209] llama-server[2307]: [33845] slot get_availabl: id  3 | task -1 | selected slot by LRU, t_last = -1
+[  134.112323] llama-server[2307]: [33845] srv  get_availabl: updating prompt cache
+[  134.112368] llama-server[2307]: [33845] srv          load:  - looking for better prompt, base f_keep = -1.000, sim = 0.000
+[  134.112404] llama-server[2307]: [33845] srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 16384 tokens, 8589934592 est)
+[  134.112443] llama-server[2307]: [33845] srv  get_availabl: prompt cache update took 0.01 ms
+[  134.112736] llama-server[2307]: [33845] slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist
+[  134.112794] llama-server[2307]: [33845] slot launch_slot_: id  3 | task 0 | processing task, is_child = 0
+[  134.112829] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | new prompt, n_ctx_slot = 16384, n_keep = 0, task.n_tokens = 3219
+[  134.112984] llama-server[2307]: [33845] srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  134.113189] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | n_tokens = 0, memory_seq_rm [0, end)
+[  134.113228] llama-server[2307]: srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  134.113261] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 512, batch.n_tokens = 512, progress = 0.159056
+[  177.051081] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | n_tokens = 512, memory_seq_rm [512, end)
+[  177.051588] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 1024, batch.n_tokens = 512, progress = 0.318111
+[  223.133115] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | n_tokens = 1024, memory_seq_rm [1024, end)
+[  223.133632] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 1536, batch.n_tokens = 512, progress = 0.477167
+[  271.227100] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | n_tokens = 1536, memory_seq_rm [1536, end)
+[  271.227641] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 2048, batch.n_tokens = 512, progress = 0.636222
+[  322.175122] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | n_tokens = 2048, memory_seq_rm [2048, end)
+[  322.175692] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 2560, batch.n_tokens = 512, progress = 0.795278
+[  374.883178] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | n_tokens = 2560, memory_seq_rm [2560, end)
+[  374.883815] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 2707, batch.n_tokens = 147, progress = 0.840944
+[  392.005101] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | n_tokens = 2707, memory_seq_rm [2707, end)
+[  392.005604] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 3215, batch.n_tokens = 508, progress = 0.998757
+[  392.046127] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | created context checkpoint 1 of 32 (pos_min = 2706, pos_max = 2706, n_tokens = 2707, size = 50.251 MiB)
+[  447.762315] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | n_tokens = 3215, memory_seq_rm [3215, end)
+[  447.763048] llama-server[2307]: [33845] slot init_sampler: id  3 | task 0 | init sampler, took 0.52 ms, tokens: text = 3219, total = 3219
+[  447.763048] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | prompt processing done, n_tokens = 3219, batch.n_tokens = 4
+[  447.793117] llama-server[2307]: [33845] slot update_slots: id  3 | task 0 | created context checkpoint 2 of 32 (pos_min = 3214, pos_max = 3214, n_tokens = 3215, size = 50.251 MiB)
+[  475.095754] llama-server[2307]: [33845] slot print_timing: id  3 | task 0 |
+[  475.102892] llama-server[2307]: [33845] slot      release: id  3 | task 0 | stop processing: n_tokens = 3252, truncated = 0
+[  475.102892] llama-server[2307]: [33845] srv  update_slots: all slots are idle
+[  481.638109] llama-server[2307]: srv  proxy_reques: proxying request to model Qwen3.5-4B-Q4_K_M on port 33845
+[  481.691600] llama-server[2307]: [33845] srv  params_from_: Chat format: peg-native
+[  481.697078] llama-server[2307]: [33845] slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.720 (> 0.100 thold), f_keep = 0.989
+[  481.697266] llama-server[2307]: [33845] slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist
+[  481.697266] llama-server[2307]: [33845] slot launch_slot_: id  3 | task 42 | processing task, is_child = 0
+[  481.697266] llama-server[2307]: [33845] slot update_slots: id  3 | task 42 | new prompt, n_ctx_slot = 16384, n_keep = 0, task.n_tokens = 4467
+[  481.697266] llama-server[2307]: [33845] slot update_slots: id  3 | task 42 | n_past = 3215, slot.prompt.tokens.size() = 3252, seq_id = 3, pos_min = 3251, n_swa = 0
+[  481.697266] llama-server[2307]: [33845] slot update_slots: id  3 | task 42 | Checking checkpoint with [3214, 3214] against 3215...
+[  481.700130] llama-server[2307]: [33845] slot update_slots: id  3 | task 42 | restored context checkpoint (pos_min = 3214, pos_max = 3214, n_tokens = 3215, n_past = 3215, size = 50.251 MiB)
+[  481.700296] llama-server[2307]: [33845] slot update_slots: id  3 | task 42 | n_tokens = 3215, memory_seq_rm [3215, end)
+[  481.700459] llama-server[2307]: [33845] slot update_slots: id  3 | task 42 | prompt processing progress, n_tokens = 3727, batch.n_tokens = 512, progress = 0.834341
+[  481.701167] llama-server[2307]: [33845] srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  481.701277] llama-server[2307]: srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  541.535261] llama-server[2307]: [33845] slot update_slots: id  3 | task 42 | n_tokens = 3727, memory_seq_rm [3727, end)
+[  541.535883] llama-server[2307]: [33845] slot update_slots: id  3 | task 42 | prompt processing progress, n_tokens = 3955, batch.n_tokens = 228, progress = 0.885382
+[  570.496508] llama-server[2307]: [33845] slot update_slots: id  3 | task 42 | n_tokens = 3955, memory_seq_rm [3955, end)
+[  570.497060] llama-server[2307]: [33845] slot update_slots: id  3 | task 42 | prompt processing progress, n_tokens = 4463, batch.n_tokens = 508, progress = 0.999105
+[  570.535699] llama-server[2307]: [33845] slot update_slots: id  3 | task 42 | created context checkpoint 3 of 32 (pos_min = 3954, pos_max = 3954, n_tokens = 3955, size = 50.251 MiB)
+[  633.644377] llama-server[2307]: [33845] slot update_slots: id  3 | task 42 | n_tokens = 4463, memory_seq_rm [4463, end)
+[  633.644876] llama-server[2307]: [33845] slot init_sampler: id  3 | task 42 | init sampler, took 0.68 ms, tokens: text = 4467, total = 4467
+[  633.644914] llama-server[2307]: [33845] slot update_slots: id  3 | task 42 | prompt processing done, n_tokens = 4467, batch.n_tokens = 4
+[  633.683117] llama-server[2307]: [33845] slot update_slots: id  3 | task 42 | created context checkpoint 4 of 32 (pos_min = 4462, pos_max = 4462, n_tokens = 4463, size = 50.251 MiB)
+[  673.120183] llama-server[2307]: [33845] slot print_timing: id  3 | task 42 |
+[  673.120874] llama-server[2307]: [33845] slot      release: id  3 | task 42 | stop processing: n_tokens = 4516, truncated = 0
+[  673.120949] llama-server[2307]: [33845] srv  update_slots: all slots are idle
+[  678.599715] llama-server[2307]: srv  proxy_reques: proxying request to model Qwen3.5-4B-Q4_K_M on port 33845
+[  678.642505] llama-server[2307]: [33845] srv  params_from_: Chat format: peg-native
+[  678.648664] llama-server[2307]: [33845] slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.959 (> 0.100 thold), f_keep = 0.732
+[  678.649237] llama-server[2307]: [33845] slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist
+[  678.649296] llama-server[2307]: [33845] slot launch_slot_: id  3 | task 96 | processing task, is_child = 0
+[  678.649345] llama-server[2307]: [33845] slot update_slots: id  3 | task 96 | new prompt, n_ctx_slot = 16384, n_keep = 0, task.n_tokens = 3448
+[  678.649396] llama-server[2307]: [33845] slot update_slots: id  3 | task 96 | n_past = 3305, slot.prompt.tokens.size() = 4516, seq_id = 3, pos_min = 4515, n_swa = 0
+[  678.649442] llama-server[2307]: [33845] slot update_slots: id  3 | task 96 | Checking checkpoint with [4462, 4462] against 3305...
+[  678.649488] llama-server[2307]: [33845] slot update_slots: id  3 | task 96 | Checking checkpoint with [3954, 3954] against 3305...
+[  678.649537] llama-server[2307]: [33845] slot update_slots: id  3 | task 96 | Checking checkpoint with [3214, 3214] against 3305...
+[  678.652648] llama-server[2307]: [33845] slot update_slots: id  3 | task 96 | restored context checkpoint (pos_min = 3214, pos_max = 3214, n_tokens = 3215, n_past = 3215, size = 50.251 MiB)
+[  678.652734] llama-server[2307]: [33845] slot update_slots: id  3 | task 96 | erased invalidated context checkpoint (pos_min = 3954, pos_max = 3954, n_tokens = 3955, n_swa = 0, pos_next = 3215, size = 50.251 MiB)
+[  678.657083] llama-server[2307]: [33845] slot update_slots: id  3 | task 96 | erased invalidated context checkpoint (pos_min = 4462, pos_max = 4462, n_tokens = 4463, n_swa = 0, pos_next = 3215, size = 50.251 MiB)
+[  678.661116] llama-server[2307]: [33845] slot update_slots: id  3 | task 96 | n_tokens = 3215, memory_seq_rm [3215, end)
+[  678.661185] llama-server[2307]: [33845] slot update_slots: id  3 | task 96 | prompt processing progress, n_tokens = 3444, batch.n_tokens = 229, progress = 0.998840
+[  678.662044] llama-server[2307]: srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  678.662137] llama-server[2307]: [33845] srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  706.301464] llama-server[2307]: [33845] slot update_slots: id  3 | task 96 | n_tokens = 3444, memory_seq_rm [3444, end)
+[  706.312181] llama-server[2307]: [33845] slot init_sampler: id  3 | task 96 | init sampler, took 0.57 ms, tokens: text = 3448, total = 3448
+[  706.312289] llama-server[2307]: [33845] slot update_slots: id  3 | task 96 | prompt processing done, n_tokens = 3448, batch.n_tokens = 4
+[  706.328089] llama-server[2307]: [33845] slot update_slots: id  3 | task 96 | created context checkpoint 3 of 32 (pos_min = 3443, pos_max = 3443, n_tokens = 3444, size = 50.251 MiB)
+[  720.425577] llama-server[2307]: [33845] slot print_timing: id  3 | task 96 |
+[  720.426238] llama-server[2307]: [33845] slot      release: id  3 | task 96 | stop processing: n_tokens = 3468, truncated = 0
+[  720.426271] llama-server[2307]: [33845] srv  update_slots: all slots are idle
