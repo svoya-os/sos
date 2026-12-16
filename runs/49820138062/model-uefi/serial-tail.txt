@@ -1,0 +1,200 @@
+[  230.758365] llama-server[2151]: [60175] print_info: FIM PAD token         = 248063 '<|fim_pad|>'
+[  230.759416] llama-server[2151]: [60175] print_info: FIM REP token         = 248064 '<|repo_name|>'
+[  230.759416] llama-server[2151]: [60175] print_info: FIM SEP token         = 248065 '<|file_sep|>'
+[  230.759416] llama-server[2151]: [60175] print_info: EOG token             = 248044 '<|endoftext|>'
+[  230.759416] llama-server[2151]: [60175] print_info: EOG token             = 248046 '<|im_end|>'
+[  230.759416] llama-server[2151]: [60175] print_info: EOG token             = 248063 '<|fim_pad|>'
+[  230.759416] llama-server[2151]: [60175] print_info: EOG token             = 248064 '<|repo_name|>'
+[  230.759416] llama-server[2151]: [60175] print_info: EOG token             = 248065 '<|file_sep|>'
+[  230.759416] llama-server[2151]: [60175] print_info: max token length      = 256
+[  230.759416] llama-server[2151]: [60175] load_tensors: loading model tensors, this can take a while... (mmap = true, direct_io = false)
+[  231.068138] llama-server[2151]: [60175] load_tensors:   CPU_Mapped model buffer size =  2603.50 MiB
+[  231.068316] llama-server[2151]: [60175] load_tensors:   CPU_REPACK model buffer size =  1297.97 MiB
+[  233.515112] llama-server[2151]: [60175] ..................................................................................
+[  233.522108] llama-server[2151]: [60175] common_init_result: added <|endoftext|> logit bias = -inf
+[  233.522218] llama-server[2151]: [60175] common_init_result: added <|im_end|> logit bias = -inf
+[  233.522289] llama-server[2151]: [60175] common_init_result: added <|fim_pad|> logit bias = -inf
+[  233.522363] llama-server[2151]: [60175] common_init_result: added <|repo_name|> logit bias = -inf
+[  233.522429] llama-server[2151]: [60175] common_init_result: added <|file_sep|> logit bias = -inf
+[  233.522501] llama-server[2151]: [60175] llama_context: constructing llama_context
+[  233.522567] llama-server[2151]: [60175] llama_context: n_seq_max     = 4
+[  233.522637] llama-server[2151]: [60175] llama_context: n_ctx         = 16384
+[  233.522741] llama-server[2151]: [60175] llama_context: n_ctx_seq     = 16384
+[  233.522814] llama-server[2151]: [60175] llama_context: n_batch       = 512
+[  233.522880] llama-server[2151]: [60175] llama_context: n_ubatch      = 512
+[  233.522945] llama-server[2151]: [60175] llama_context: causal_attn   = 1
+[  233.523057] llama-server[2151]: [60175] llama_context: flash_attn    = enabled
+[  233.523133] llama-server[2151]: [60175] llama_context: kv_unified    = true
+[  233.523199] llama-server[2151]: [60175] llama_context: freq_base     = 10000000.0
+[  233.523264] llama-server[2151]: [60175] llama_context: freq_scale    = 1
+[  233.523329] llama-server[2151]: [60175] llama_context: n_ctx_seq (16384) < n_ctx_train (262144) -- the full capacity of the model will not be utilized
+[  233.523395] llama-server[2151]: [60175] llama_context:        CPU  output buffer size =     3.79 MiB
+[  233.523460] llama-server[2151]: [60175] llama_kv_cache:        CPU KV buffer size =   272.00 MiB
+[  233.698119] llama-server[2151]: [60175] llama_kv_cache: size =  272.00 MiB ( 16384 cells,   8 layers,  4/1 seqs), K (q8_0):  136.00 MiB, V (q8_0):  136.00 MiB
+[  233.698286] llama-server[2151]: [60175] llama_kv_cache: attn_rot_k = 1
+[  233.698358] llama-server[2151]: [60175] llama_kv_cache: attn_rot_v = 1
+[  233.830196] llama-server[2151]: [60175] llama_memory_recurrent:        CPU RS buffer size =   201.00 MiB
+[  233.839604] llama-server[2151]: [60175] llama_memory_recurrent: size =  201.00 MiB (     4 cells,  32 layers,  4 seqs), R (f32):    9.00 MiB, S (f32):  192.00 MiB
+[  233.839604] llama-server[2151]: [60175] sched_reserve: reserving ...
+[  233.839604] llama-server[2151]: [60175] sched_reserve: resolving fused Gated Delta Net support:
+[  233.849147] llama-server[2151]: [60175] sched_reserve: fused Gated Delta Net (autoregressive) enabled
+[  233.849147] llama-server[2151]: [60175] sched_reserve: fused Gated Delta Net (chunked) enabled
+[  233.849147] llama-server[2151]: [60175] sched_reserve:        CPU compute buffer size =   495.00 MiB
+[  233.849147] llama-server[2151]: [60175] sched_reserve: graph nodes  = 1929
+[  233.849147] llama-server[2151]: [60175] sched_reserve: graph splits = 1
+[  233.849147] llama-server[2151]: [60175] sched_reserve: reserve took 12.65 ms, sched copies = 1
+[  233.849147] llama-server[2151]: [60175] common_init_from_params: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+[  235.517135] llama-server[2151]: [60175] clip_model_loader: model name:   Qwen3.5-4B
+[  235.517645] llama-server[2151]: [60175] clip_model_loader: description:
+[  235.517696] llama-server[2151]: [60175] clip_model_loader: GGUF version: 3
+[  235.517784] llama-server[2151]: [60175] clip_model_loader: alignment:    32
+[  235.517836] llama-server[2151]: [60175] clip_model_loader: n_tensors:    298
+[  235.517881] llama-server[2151]: [60175] clip_model_loader: n_kv:         32
+[  235.517934] llama-server[2151]: [60175]
+[  235.517978] llama-server[2151]: [60175] clip_model_loader: has vision encoder
+[  235.518083] llama-server[2151]: [60175] clip_ctx: CLIP using CPU backend
+[  235.518485] llama-server[2151]: [60175] load_hparams: Qwen-VL models require at minimum 1024 image tokens to function correctly on grounding tasks
+[  235.518581] llama-server[2151]: [60175] load_hparams: if you encounter problems with accuracy, try adding --image-min-tokens 1024
+[  235.518668] llama-server[2151]: [60175] load_hparams: more info: https://github.com/ggml-org/llama.cpp/issues/16842
+[  235.518722] llama-server[2151]: [60175]
+[  235.518851] llama-server[2151]: [60175] load_hparams: projector:          qwen3vl_merger
+[  235.518945] llama-server[2151]: [60175] load_hparams: n_embd:             1024
+[  235.519091] llama-server[2151]: [60175] load_hparams: n_head:             16
+[  235.519190] llama-server[2151]: [60175] load_hparams: n_ff:               4096
+[  235.519294] llama-server[2151]: [60175] load_hparams: n_layer:            24
+[  235.519391] llama-server[2151]: [60175] load_hparams: ffn_op:             gelu
+[  235.519495] llama-server[2151]: [60175] load_hparams: projection_dim:     2560
+[  235.519595] llama-server[2151]: [60175]
+[  235.521381] llama-server[2151]: [60175] --- vision hparams ---
+[  235.521444] llama-server[2151]: [60175] load_hparams: image_size:         768
+[  235.521490] llama-server[2151]: [60175] load_hparams: patch_size:         16
+[  235.521540] llama-server[2151]: [60175] load_hparams: has_llava_proj:     0
+[  235.521585] llama-server[2151]: [60175] load_hparams: minicpmv_version:   0
+[  235.521628] llama-server[2151]: [60175] load_hparams: n_merge:            2
+[  235.521675] llama-server[2151]: [60175] load_hparams: n_wa_pattern: 0
+[  235.521719] llama-server[2151]: [60175] load_hparams: image_min_pixels:   8192
+[  235.521805] llama-server[2151]: [60175] load_hparams: image_max_pixels:   4194304
+[  235.521852] llama-server[2151]: [60175]
+[  235.521895] llama-server[2151]: [60175] load_hparams: model size:         641.26 MiB
+[  235.521963] llama-server[2151]: [60175] load_hparams: metadata size:      0.10 MiB
+[  236.102657] llama-server[2151]: [60175] warmup: warmup with image size = 1472 x 1472
+[  236.105398] llama-server[2151]: [60175] alloc_compute_meta:        CPU compute buffer size =   223.30 MiB
+[  236.105518] llama-server[2151]: [60175] alloc_compute_meta: graph splits = 1, nodes = 736
+[  236.105652] llama-server[2151]: [60175] warmup: flash attention is enabled
+[  236.105797] llama-server[2151]: [60175] srv    load_model: loaded multimodal model, '/srv/ai/views/llama.cpp/Qwen3.5-4B-Q4_K_M/mmproj-F16.gguf'
+[  236.105915] llama-server[2151]: [60175] srv    load_model: initializing slots, n_slots = 4
+[  237.225433] llama-server[2151]: [60175] common_speculative_is_compat: the target context does not support partial sequence removal
+[  237.258116] llama-server[2151]: [60175] srv    load_model: speculative decoding not supported by this context
+[  237.258280] llama-server[2151]: [60175] slot   load_model: id  0 | task -1 | new slot, n_ctx = 16384
+[  237.258363] llama-server[2151]: [60175] slot   load_model: id  1 | task -1 | new slot, n_ctx = 16384
+[  237.258453] llama-server[2151]: [60175] slot   load_model: id  2 | task -1 | new slot, n_ctx = 16384
+[  237.258532] llama-server[2151]: [60175] slot   load_model: id  3 | task -1 | new slot, n_ctx = 16384
+[  237.258610] llama-server[2151]: [60175] srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+[  237.258693] llama-server[2151]: [60175] srv    load_model: use `--cache-ram 0` to disable the prompt cache
+[  237.258772] llama-server[2151]: [60175] srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+[  237.258894] llama-server[2151]: [60175] srv          init: init: idle slots will be saved to prompt cache and cleared upon starting a new task
+[  237.281085] llama-server[2151]: [60175] init: chat template, example_format: '<|im_start|>system
+[  237.281192] llama-server[2151]: [60175] You are a helpful assistant<|im_end|>
+[  237.281278] llama-server[2151]: [60175] <|im_start|>user
+[  237.281347] llama-server[2151]: [60175] Hello<|im_end|>
+[  237.281420] llama-server[2151]: [60175] <|im_start|>assistant
+[  237.281487] llama-server[2151]: [60175] Hi there<|im_end|>
+[  237.281553] llama-server[2151]: [60175] <|im_start|>user
+[  237.281618] llama-server[2151]: [60175] How are you?<|im_end|>
+[  237.281699] llama-server[2151]: [60175] <|im_start|>assistant
+[  237.281766] llama-server[2151]: [60175] <think>
+[  237.281872] llama-server[2151]: [60175] '
+[  237.303195] llama-server[2151]: [60175] srv          init: init: chat template, thinking = 1
+[  237.303346] llama-server[2151]: [60175] main: model loaded
+[  237.303434] llama-server[2151]: [60175] main: server is listening on http://127.0.0.1:60175
+[  237.303504] llama-server[2151]: [60175] main: starting the main loop...
+[  237.307130] llama-server[2151]: [60175] cmd_child_to_router:ready
+[  237.307231] llama-server[2151]: [60175] srv  update_slots: all slots are idle
+[  237.307299] llama-server[2151]: [60175] srv    operator(): child server monitoring thread started, waiting for EOF on stdin...
+[  237.309103] llama-server[2151]: srv  proxy_reques: proxying request to model Qwen3.5-4B-Q4_K_M on port 60175
+[  237.364067] llama-server[2151]: [60175] srv  params_from_: Chat format: peg-native
+[  237.367051] llama-server[2151]: [60175] slot get_availabl: id  3 | task -1 | selected slot by LRU, t_last = -1
+[  237.367113] llama-server[2151]: [60175] srv  get_availabl: updating prompt cache
+[  237.367161] llama-server[2151]: [60175] srv          load:  - looking for better prompt, base f_keep = -1.000, sim = 0.000
+[  237.367217] llama-server[2151]: [60175] srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 16384 tokens, 8589934592 est)
+[  237.367263] llama-server[2151]: [60175] srv  get_availabl: prompt cache update took 0.07 ms
+[  237.367907] llama-server[2151]: [60175] slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist
+[  237.367973] llama-server[2151]: [60175] slot launch_slot_: id  3 | task 0 | processing task, is_child = 0
+[  237.368073] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | new prompt, n_ctx_slot = 16384, n_keep = 0, task.n_tokens = 3219
+[  237.371048] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | n_tokens = 0, memory_seq_rm [0, end)
+[  237.371256] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 512, batch.n_tokens = 512, progress = 0.159056
+[  237.371313] llama-server[2151]: [60175] srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  237.371360] llama-server[2151]: srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  302.538998] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | n_tokens = 512, memory_seq_rm [512, end)
+[  302.539720] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 1024, batch.n_tokens = 512, progress = 0.318111
+[  371.378209] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | n_tokens = 1024, memory_seq_rm [1024, end)
+[  371.378918] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 1536, batch.n_tokens = 512, progress = 0.477167
+[  442.667412] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | n_tokens = 1536, memory_seq_rm [1536, end)
+[  442.668068] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 2048, batch.n_tokens = 512, progress = 0.636222
+[  517.433123] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | n_tokens = 2048, memory_seq_rm [2048, end)
+[  517.433771] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 2560, batch.n_tokens = 512, progress = 0.795278
+[  595.510604] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | n_tokens = 2560, memory_seq_rm [2560, end)
+[  595.511348] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 2707, batch.n_tokens = 147, progress = 0.840944
+[  621.655612] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | n_tokens = 2707, memory_seq_rm [2707, end)
+[  621.656260] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | prompt processing progress, n_tokens = 3215, batch.n_tokens = 508, progress = 0.998757
+[  621.693782] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | created context checkpoint 1 of 32 (pos_min = 2706, pos_max = 2706, n_tokens = 2707, size = 50.251 MiB)
+[  623.504721] dbus-daemon[1012]: [system] Activating via systemd: service name='org.opensuse.Snapper' unit='snapperd.service' requested by ':1.51' (uid=1000 pid=2246 comm="snapper --utc --jsonout -c root list --disable-use" label="unconfined")
+[  623.507360] systemd[1]: Starting snapperd.service - DBus interface for snapper...
+[  623.569797] dbus-daemon[1012]: [system] Successfully activated service 'org.opensuse.Snapper'
+[  623.571169] systemd[1]: Started snapperd.service - DBus interface for snapper.
+[  683.637225] systemd[1]: snapperd.service: Deactivated successfully.
+[  702.106472] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | n_tokens = 3215, memory_seq_rm [3215, end)
+[  702.107886] llama-server[2151]: [60175] slot init_sampler: id  3 | task 0 | init sampler, took 0.64 ms, tokens: text = 3219, total = 3219
+[  702.108049] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | prompt processing done, n_tokens = 3219, batch.n_tokens = 4
+[  702.147965] llama-server[2151]: [60175] slot update_slots: id  3 | task 0 | created context checkpoint 2 of 32 (pos_min = 3214, pos_max = 3214, n_tokens = 3215, size = 50.251 MiB)
+[  792.838320] llama-server[2151]: [60175] slot print_timing: id  3 | task 0 |
+[  792.838998] llama-server[2151]: [60175] prompt eval time =  466767.76 ms /  3219 tokens (  145.00 ms per token,     6.90 tokens per second)
+[  792.839111] llama-server[2151]: [60175]        eval time =   88692.66 ms /    81 tokens ( 1094.97 ms per token,     0.91 tokens per second)
+[  792.839167] llama-server[2151]: [60175]       total time =  555460.42 ms /  3300 tokens
+[  792.839224] llama-server[2151]: [60175] slot      release: id  3 | task 0 | stop processing: n_tokens = 3299, truncated = 0
+[  792.839291] llama-server[2151]: [60175] srv  update_slots: all slots are idle
+[  792.846517] llama-server[2151]: srv  proxy_reques: proxying request to model Qwen3.5-4B-Q4_K_M on port 60175
+[  792.901096] llama-server[2151]: [60175] srv  params_from_: Chat format: peg-native
+[  792.905110] llama-server[2151]: [60175] slot get_availabl: id  3 | task -1 | selected slot by LCP similarity, sim_best = 0.980 (> 0.100 thold), f_keep = 1.000
+[  792.906149] llama-server[2151]: [60175] slot launch_slot_: id  3 | task -1 | sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist
+[  792.906239] llama-server[2151]: [60175] slot launch_slot_: id  3 | task 89 | processing task, is_child = 0
+[  792.906297] llama-server[2151]: [60175] slot update_slots: id  3 | task 89 | new prompt, n_ctx_slot = 16384, n_keep = 0, task.n_tokens = 3367
+[  792.906351] llama-server[2151]: [60175] slot update_slots: id  3 | task 89 | n_tokens = 3299, memory_seq_rm [3299, end)
+[  792.906458] llama-server[2151]: [60175] slot update_slots: id  3 | task 89 | prompt processing progress, n_tokens = 3363, batch.n_tokens = 64, progress = 0.998812
+[  792.907912] llama-server[2151]: [60175] srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  792.910213] llama-server[2151]: srv  log_server_r: done request: POST /v1/chat/completions 127.0.0.1 200
+[  792.946662] llama-server[2151]: [60175] slot update_slots: id  3 | task 89 | created context checkpoint 3 of 32 (pos_min = 3298, pos_max = 3298, n_tokens = 3299, size = 50.251 MiB)
+[  805.829182] llama-server[2151]: [60175] slot update_slots: id  3 | task 89 | n_tokens = 3363, memory_seq_rm [3363, end)
+[  805.830631] llama-server[2151]: [60175] slot init_sampler: id  3 | task 89 | init sampler, took 0.72 ms, tokens: text = 3367, total = 3367
+[  805.832091] llama-server[2151]: [60175] slot update_slots: id  3 | task 89 | prompt processing done, n_tokens = 3367, batch.n_tokens = 4
+[  920.620257] systemd[1]: Starting systemd-tmpfiles-clean.service - Cleanup of Temporary Directories...
+[  920.653385] systemd[1]: systemd-tmpfiles-clean.service: Deactivated successfully.
+[  920.653699] systemd[1]: Finished systemd-tmpfiles-clean.service - Cleanup of Temporary Directories.
+[  949.912045] llama-server[2151]: [60175] slot print_timing: id  3 | task 89 |
+[  949.912689] llama-server[2151]: [60175] prompt eval time =   15695.65 ms /    68 tokens (  230.82 ms per token,     4.33 tokens per second)
+[  949.912746] llama-server[2151]: [60175]        eval time =  141309.71 ms /    66 tokens ( 2141.06 ms per token,     0.47 tokens per second)
+[  949.912798] llama-server[2151]: [60175]       total time =  157005.36 ms /   134 tokens
+[  949.913700] llama-server[2151]: [60175] slot      release: id  3 | task 89 | stop processing: n_tokens = 3432, truncated = 0
+[  949.913902] llama-server[2151]: [60175] srv  update_slots: all slots are idle
+[  949.970964] jacksond[1437]: INFO jackson.engine: turn done in 722304 ms: local/Qwen3.5-4B-Q4_K_M, 6586+147 tokens
+[  956.749932] unix_chkpwd[2314]: password check failed for user (svoya)
+[  956.750971] quickshell[2311]: pam_unix(svoya-lock:auth): authentication failure; logname=svoya uid=1000 euid=1000 tty= ruser= rhost=  user=svoya
+[ 1218.230284] dbus-daemon[1012]: [system] Activating via systemd: service name='org.opensuse.Snapper' unit='snapperd.service' requested by ':1.53' (uid=1000 pid=2360 comm="snapper --utc --jsonout -c root list --disable-use" label="unconfined")
+[ 1218.232901] systemd[1]: Starting snapperd.service - DBus interface for snapper...
+[ 1218.278607] dbus-daemon[1012]: [system] Successfully activated service 'org.opensuse.Snapper'
+[ 1218.278815] systemd[1]: Started snapperd.service - DBus interface for snapper.
+[ 1278.344730] systemd[1]: snapperd.service: Deactivated successfully.
+[ 1816.904214] dbus-daemon[1012]: [system] Activating via systemd: service name='org.opensuse.Snapper' unit='snapperd.service' requested by ':1.55' (uid=1000 pid=2453 comm="snapper --utc --jsonout -c root list --disable-use" label="unconfined")
+[ 1816.906372] systemd[1]: Starting snapperd.service - DBus interface for snapper...
+[ 1816.931377] dbus-daemon[1012]: [system] Successfully activated service 'org.opensuse.Snapper'
+[ 1816.931600] systemd[1]: Started snapperd.service - DBus interface for snapper.
+[ 1861.848756] unix_chkpwd[2467]: password check failed for user (svoya)
+[ 1861.849438] quickshell[2464]: pam_unix(svoya-lock:auth): authentication failure; logname=svoya uid=1000 euid=1000 tty= ruser= rhost=  user=svoya
+[ 1876.999848] systemd[1]: snapperd.service: Deactivated successfully.
+[ 2418.806894] dbus-daemon[1012]: [system] Activating via systemd: service name='org.opensuse.Snapper' unit='snapperd.service' requested by ':1.57' (uid=1000 pid=2551 comm="snapper --utc --jsonout -c root list --disable-use" label="unconfined")
+[ 2418.809694] systemd[1]: Starting snapperd.service - DBus interface for snapper...
+[ 2418.843109] dbus-daemon[1012]: [system] Successfully activated service 'org.opensuse.Snapper'
+[ 2418.843345] systemd[1]: Started snapperd.service - DBus interface for snapper.
+[ 2478.856573] systemd[1]: snapperd.service: Deactivated successfully.
+[ 2772.777854] unix_chkpwd[2608]: password check failed for user (svoya)
+[ 2772.778627] quickshell[2605]: pam_unix(svoya-lock:auth): authentication failure; logname=svoya uid=1000 euid=1000 tty= ruser= rhost=  user=svoya
