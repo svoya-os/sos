@@ -1,0 +1,199 @@
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: Applied config to mouse qemu-qemu-usb-tablet, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse-1, sens 0.00
+WARN ]: No rule found for Virtual-1, trying to use the first.
+WARN ]: FIXME: color management protocol is enabled and outputs changed, check preferred image description changes
+WARN ]: No rule found for Virtual-1, trying to use the first.
+ERR ]: CConfigWatcher: got an event for wd 22 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 23 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 25 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 26 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 27 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 28 which we don't have?!
+DEBUG ]: Using config: /usr/share/svoya/hypr/hyprland.conf
+DEBUG ]: ApplyConfigToKeyboard for "power-button", hasconfig: 0
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: ApplyConfigToKeyboard for "at-translated-set-2-keyboard", hasconfig: 0
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: Applied config to mouse qemu-qemu-usb-tablet, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse-1, sens 0.00
+WARN ]: No rule found for Virtual-1, trying to use the first.
+ERR ]: Couldn't commit output named Virtual-1
+WARN ]: FIXME: color management protocol is enabled and outputs changed, check preferred image description changes
+SOS-DIAG end ready
+[   13.662217] chronyd[1097]: Selected source 91.189.91.112 (3.ntp.ubuntu.com)
+[   13.662251] chronyd[1097]: System clock wrong by 1.341687 seconds
+[   15.004356] systemd-resolved[731]: Clock change detected. Flushing caches.
+[   15.004491] chronyd[1097]: System clock was stepped by 1.341687 seconds
+[   15.004546] chronyd[1097]: System clock TAI offset set to 37 seconds
+[   17.774705] systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+[   26.666951] systemd[1278]: Started kitty-1799-0.scope - kitty child process: 1813 launched by: 1799.
+[   35.668075] sos-vm-test[1838]: SOS-STEP installer-start
+[   35.689064] sudo[1840]:    svoya : TTY=pts/0 ; PWD=/home/svoya ; USER=root ; COMMAND=/usr/bin/env WAYLAND_DISPLAY=wayland-1 XDG_RUNTIME_DIR=/run/user/1000 XDG_SESSION_TYPE=wayland QT_QPA_PLATFORM=wayland;xcb QT_WAYLAND_DISABLE_WINDOWDECORATION=0 LANG=en_US.UTF-8 XCURSOR_THEME=Adwaita XCURSOR_SIZE=24 /usr/lib/svoya/installer/launch -c /tmp/sos-vm-test-calamares
+[   35.689472] sudo[1840]: pam_unix(sudo:session): session opened for user root(uid=0) by svoya(uid=1000)
+[   35.956122] dbus-daemon[1047]: [system] Activating via systemd: service name='org.freedesktop.locale1' unit='dbus-org.freedesktop.locale1.service' requested by ':1.49' (uid=0 pid=1843 comm="calamares -c /tmp/sos-vm-test-calamares" label="unconfined")
+[   35.963335] systemd[1]: Starting systemd-localed.service - Locale Service...
+[   36.015608] systemd[1]: Started systemd-localed.service - Locale Service.
+[   36.015792] dbus-daemon[1047]: [system] Successfully activated service 'org.freedesktop.locale1'
+[   36.204959] dbus-daemon[1047]: [system] Activating service name='org.kde.kpmcore.helperinterface' requested by ':1.49' (uid=0 pid=1843 comm="calamares -c /tmp/sos-vm-test-calamares" label="unconfined") (using servicehelper)
+[   36.220838] org.kde.kpmcore.helperinterface[1863]: Detected locale "C" with character encoding "ANSI_X3.4-1968", which is not UTF-8.
+[   36.220838] org.kde.kpmcore.helperinterface[1863]: Qt depends on a UTF-8 locale, and has switched to "C.UTF-8" instead.
+[   36.220838] org.kde.kpmcore.helperinterface[1863]: If this causes problems, reconfigure your locale. See the locale(1) manual
+[   36.220838] org.kde.kpmcore.helperinterface[1863]: for more information.
+[   36.221932] dbus-daemon[1047]: [system] Successfully activated service 'org.kde.kpmcore.helperinterface'
+[   36.569925] dbus-daemon[1047]: [system] Rejected send message, 5 matched rules; type="method_call", sender=":1.49" (uid=0 pid=1843 comm="calamares -c /tmp/sos-vm-test-calamares" label="unconfined") interface="org.freedesktop.locale1" member="SetX11Keyboard" error name="(unset)" requested_reply="0" destination="org.freedesktop.locale1" (uid=0 pid=1854 comm="/usr/lib/systemd/systemd-localed" label="unconfined")
+[   36.787043] kernel: SGI XFS with ACLs, security attributes, realtime, quota, no debug enabled
+[   36.808040] kernel: JFS: nTxBlock = 8192, nTxLock = 65536
+[   36.847084] kernel: QNX4 filesystem 0.2.3 registered.
+[   36.887073] kernel: raid6: avx512x4 gen() 48197 MB/s
+[   36.905036] kernel: raid6: avx512x2 gen() 69120 MB/s
+[   36.921066] kernel: raid6: avx512x1 gen() 51931 MB/s
+[   36.938037] kernel: raid6: avx2x4   gen() 45603 MB/s
+[   36.955071] kernel: raid6: avx2x2   gen() 43521 MB/s
+[   36.972036] kernel: raid6: avx2x1   gen() 36306 MB/s
+[   36.972073] kernel: raid6: using algorithm avx512x2 gen() 69120 MB/s
+[   36.988092] kernel: raid6: .... xor() 38600 MB/s, rmw enabled
+[   36.988167] kernel: raid6: using avx512x2 recovery algorithm
+[   36.991058] kernel: xor: automatically using best checksumming function   avx       
+[   37.116086] kernel: Btrfs loaded, zoned=yes, fsverity=yes
+[   37.296208] netavark[1053]: timeout met: exiting after 30 secs of inactivity
+[   37.297704] systemd[1]: netavark-dhcp-proxy.service: Deactivated successfully.
+[   37.522635] systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+[   62.199232] dbus-daemon[1047]: [system] Activating via systemd: service name='org.freedesktop.timedate1' unit='dbus-org.freedesktop.timedate1.service' requested by ':1.54' (uid=0 pid=2028 comm="/usr/bin/timedatectl set-timezone Europe/Tallinn" label="unconfined")
+[   62.204064] systemd[1]: Starting systemd-timedated.service - Time & Date Service...
+[   62.247474] systemd[1]: Started systemd-timedated.service - Time & Date Service.
+[   62.247660] dbus-daemon[1047]: [system] Successfully activated service 'org.freedesktop.timedate1'
+[   62.249657] systemd-timedated[2029]: Changed time zone to 'Europe/Tallinn' (EEST).
+[   66.049347] systemd[1]: systemd-localed.service: Deactivated successfully.
+[   70.061560] systemd[1]: snapperd.service: Deactivated successfully.
+[   80.820813] chronyd[1097]: Selected source 91.189.91.113 (4.ntp.ubuntu.com)
+[   92.281806] systemd[1]: systemd-timedated.service: Deactivated successfully.
+[   98.311102] kernel:  nvme0n1:
+[   98.716100] kernel:  nvme0n1: p1
+[   98.751234] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[   98.782599] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[   98.796892] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[   98.841775] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[   98.863769] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[   98.917773] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[   99.180036] kernel:  nvme0n1: p1
+[  100.317757] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  100.347663] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  100.362555] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  100.406839] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  100.427865] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  100.477529] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  100.505197] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  100.758113] kernel:  nvme0n1: p1
+[  100.816814] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  100.849264] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  100.864304] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  100.912256] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  100.940838] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  100.982365] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  100.996409] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  101.092179] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  101.169282] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  101.189510] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  101.470084] kernel:  nvme0n1: p1
+[  102.304847] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  102.336297] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  102.366757] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  102.401971] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  102.433302] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  102.464726] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  102.759092] kernel:  nvme0n1: p1 p2
+[  102.812381] (udev-worker)[2074]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  102.812433] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  102.847800] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  102.847990] (udev-worker)[2074]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  102.867628] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  102.871346] (udev-worker)[2074]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  102.915354] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  102.916264] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  102.947108] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  102.947649] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  102.989719] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  102.989924] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  103.256042] kernel:  nvme0n1: p1 p2
+[  104.305495] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  104.305892] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  104.341172] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  104.341217] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  104.358431] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  104.368528] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  104.414374] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  104.414703] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  104.437331] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  104.450427] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  104.488522] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  104.488587] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  106.308223] (udev-worker)[2077]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  106.324378] (udev-worker)[2077]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  106.565361] kernel:  nvme0n1: p1 p2
+[  106.605776] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  106.606594] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  106.650350] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  106.651335] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  106.690328] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  106.692808] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  106.734710] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  106.735039] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  106.780597] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  106.785750] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  106.821431] (udev-worker)[2187]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  106.821502] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  106.897552] (udev-worker)[2077]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  106.961232] (udev-worker)[2074]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  106.961279] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  107.032148] (udev-worker)[2074]: nvme0n1p2: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p2/queue/scheduler", ignoring: No such file or directory
+[  107.032389] (udev-worker)[2077]: nvme0n1p1: /usr/lib/udev/rules.d/60-svoya-iosched.rules:2 ATTR{queue/scheduler}="none": Could not chase sysfs attribute "/sys/devices/pci0000:00/0000:00:04.0/nvme/nvme0/nvme0n1/nvme0n1p1/queue/scheduler", ignoring: No such file or directory
+[  107.172107] kernel: BTRFS: device label sos_root devid 1 transid 9 /dev/nvme0n1p2 (259:2) scanned by mount (2269)
+[  107.172376] kernel: BTRFS info (device nvme0n1p2): first mount of filesystem d2f645db-b37a-421a-b616-2ae99b02aa6d
+[  107.172391] kernel: BTRFS info (device nvme0n1p2): using crc32c checksum algorithm
+[  107.178030] kernel: BTRFS info (device nvme0n1p2): checking UUID tree
+[  107.178052] kernel: BTRFS info (device nvme0n1p2): enabling ssd optimizations
+[  107.178061] kernel: BTRFS info (device nvme0n1p2): turning on async discard
+[  107.178068] kernel: BTRFS info (device nvme0n1p2): enabling free space tree
+[  107.178075] kernel: BTRFS info (device nvme0n1p2): use zstd compression, level 1
+[  107.236934] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4.mount: Deactivated successfully.
+[  107.246044] kernel: BTRFS info (device nvme0n1p2): last unmount of filesystem d2f645db-b37a-421a-b616-2ae99b02aa6d
+[  107.255032] kernel: BTRFS: device label sos_root devid 1 transid 11 /dev/nvme0n1p2 (259:2) scanned by mount (2295)
+[  107.255079] kernel: BTRFS info (device nvme0n1p2): first mount of filesystem d2f645db-b37a-421a-b616-2ae99b02aa6d
+[  107.255091] kernel: BTRFS info (device nvme0n1p2): using crc32c checksum algorithm
+[  107.266214] kernel: BTRFS info (device nvme0n1p2): enabling ssd optimizations
+[  107.266252] kernel: BTRFS info (device nvme0n1p2): turning on async discard
+[  107.266263] kernel: BTRFS info (device nvme0n1p2): enabling free space tree
+[  107.266305] kernel: BTRFS info (device nvme0n1p2): use zstd compression, level 1
+[  187.263685] systemd[1]: tmp-tmp3kaa4c_s-filesystem.mount: Deactivated successfully.
+[  203.563636] sos-installer[2483]: pool: resolute (main)
+[  205.501405] sos-installer[2719]: boot loader packages installed from the medium: grub-efi-amd64-signed shim-signed grub-efi-amd64
+[  212.919044] kernel: NET: Registered PF_ALG protocol family
+[  216.386879] sos-installer[5882]: dracut installed from the medium
+[  216.394202] sos-installer[5885]: dracut for 7.0.0-31-generic
+[  226.009177] sos-installer[9046]: no NVIDIA GPU found; nothing to install
+[  227.368060] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-tmp-grub\x2dbtrfs.d4GBeSQSH9.mount: Deactivated successfully.
+[  227.438531] sos-installer[9612]: fallback boot path installed
+[  227.523300] sos-installer[9624]: firmware boot entry: SOS
+[  227.722854] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-media-sos\x2dmedium.mount: Deactivated successfully.
+[  227.734159] sos-installer[9683]: installation finalized
+[  227.758494] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-var-log.mount: Deactivated successfully.
+[  227.804917] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-var-lib-containers.mount: Deactivated successfully.
+[  228.346371] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-sys-firmware-efi-efivars.mount: Deactivated successfully.
+[  228.346497] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-sys.mount: Deactivated successfully.
+[  228.346543] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-run-udev.mount: Deactivated successfully.
+[  228.346590] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-run-systemd-resolve.mount: Deactivated successfully.
+[  228.346646] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-run.mount: Deactivated successfully.
+[  228.346702] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-proc.mount: Deactivated successfully.
+[  228.346749] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-dev.mount: Deactivated successfully.
+[  228.346796] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-boot-efi.mount: Deactivated successfully.
+[  228.346848] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-srv-ai.mount: Deactivated successfully.
+[  228.346899] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-var-cache.mount: Deactivated successfully.
+[  228.346946] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-.snapshots.mount: Deactivated successfully.
+[  228.346995] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4-home.mount: Deactivated successfully.
+[  228.347078] systemd[1]: tmp-calamares\x2droot\x2dqwlv4wb4.mount: Deactivated successfully.
+[  229.061049] kernel: BTRFS info (device nvme0n1p2): last unmount of filesystem d2f645db-b37a-421a-b616-2ae99b02aa6d
+[=3h[=3h[=3hBdsDxe: loading Boot0005 "SOS" from HD(1,GPT,ADD1205D-F80E-4CD6-ADA6-00BA9F8557B1,0x1000,0x100000)/\EFI\ubuntu\shimx64.efi
+BdsDxe: starting Boot0005 "SOS" from HD(1,GPT,ADD1205D-F80E-4CD6-ADA6-00BA9F8557B1,0x1000,0x100000)/\EFI\ubuntu\shimx64.efi
