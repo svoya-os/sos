@@ -1,0 +1,404 @@
+SOS-GRUB platform=efi unicode=1 theme-fonts=1 lockdown= gfxmode=auto
+      before booting or `c' for a command-line.                            *SOS 26.10  ?  ???                                                           SOS (safe graphics ? ?????????? ???????)                                    SOS ? test in RAM ? ???????? ? ?????? (toram)                               Language ? ????: en                                                         UEFI firmware settings ? ????????? UEFI                                     Reboot ? ????????????                                                       Power off ? ??????????                                                                                                                                                                                                                                                                                                                                                                                                                                                     The highlighted entry will be executed automatically in 45s.                   The highlighted entry will be executed automatically in 44s.                   The highlighted entry will be executed automatically in 43s.                   The highlighted entry will be executed automatically in 42s.                   The highlighted entry will be executed automatically in 41s.                                                                                                                                                                              SOS-MARK 95.38 agent-start
+[   95.352699] systemd[1]: Starting sos-live-user.service - SOS live session user groups...
+[   95.355462] systemd[1]: Started sos-vm-test.service - SOS VM test agent (serial milestones).
+SOS-MARK 95.47 network-online
+[   95.416628] systemd[1]: sos-live-user.service: Deactivated successfully.
+[   95.416955] systemd[1]: Finished sos-live-user.service - SOS live session user groups.
+[  115.538238] systemd[1]: plymouth-quit.service: Failed with result 'timeout'.
+[  115.538517] systemd[1]: Failed to start plymouth-quit.service - Terminate Plymouth Boot Screen.
+[  125.538735] systemd[1]: plymouth-quit-wait.service: Failed with result 'timeout'.
+[  125.539084] systemd[1]: Failed to start plymouth-quit-wait.service - Hold until boot process finishes up.
+[  125.540844] systemd[1]: Starting greetd.service - Greeter daemon...
+sos-vm-test.service
+[  130.603084] systemd[1]: Started greetd.service - Greeter daemon.
+[  130.668738] greetd[1376]: pam_unix(greetd:session): session opened for user svoya(uid=1000) by svoya(uid=0)
+[  130.677109] systemd-logind[1017]: New session '1' of user 'svoya' with class 'user' and type 'tty'.
+[  130.722130] (systemd)[1402]: pam_unix(systemd-user:session): session opened for user svoya(uid=1000) by svoya(uid=0)
+[  130.723185] systemd-logind[1017]: New session '2' of user 'svoya' with class 'manager' and type 'unspecified'.
+[  130.871959] systemd[1]: Started session-1.scope - Session 1 of User svoya.
+[  130.914563] pipewire[1424]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.914810] pipewire[1424]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.915074] pipewire[1424]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.921895] greetd[1376]: gkr-pam: couldn't unlock the login keyring.
+[  130.949802] pipewire-pulse[1438]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.950110] pipewire-pulse[1438]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.950310] pipewire-pulse[1438]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.955584] wireplumber[1433]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.955851] wireplumber[1433]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.956090] wireplumber[1433]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.971948] wireplumber[1433]: m-snapd-permission-prompting: <WpAudioPermissionPrompting:0x63de13a10970> Failed to connect to snapd: No such file or directory
+[  131.125741] wireplumber[1433]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+SOS-MARK 131.16 greetd-active
+SOS-MARK 132.19 hyprland-running
+[  132.438845] systemd[1402]: Started hyprpolkitagent.service - Hyprland Polkit Authentication Agent.
+[  132.867534] xdg-desktop-portal-gtk[1612]: AT-SPI: Error retrieving accessibility bus address: org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files
+[  133.028866] /usr/libexec/xdg-desktop-portal[1574]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.RealtimeKit1 was not provided by any .service files
+[  133.029215] /usr/libexec/xdg-desktop-portal[1574]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.RealtimeKit1 was not provided by any .service files
+[  133.029502] /usr/libexec/xdg-desktop-portal[1574]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.RealtimeKit1 was not provided by any .service files
+[  133.045819] dbus-daemon[1423]: [session uid=1000 pid=1423 pidfd=5] Activating via systemd: service name='org.freedesktop.impl.portal.desktop.hyprland' unit='xdg-desktop-portal-hyprland.service' requested by ':1.22' (uid=1000 pid=1574 comm="/usr/libexec/xdg-desktop-portal" label="unconfined")
+[  133.052126] systemd[1402]: Starting xdg-desktop-portal-hyprland.service - Portal service (Hyprland implementation)...
+[  133.066442] dbus-daemon[1423]: [session uid=1000 pid=1423 pidfd=5] Successfully activated service 'org.freedesktop.impl.portal.desktop.hyprland'
+[  133.067489] systemd[1402]: Started xdg-desktop-portal-hyprland.service - Portal service (Hyprland implementation).
+[  133.119088] hyprpolkitagent[1568]: qt.qpa.services: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for ''")
+[  133.168632] jacksond[1580]: INFO jackson.service: listening on /run/user/1000/svoya/jackson.sock
+[  133.378359] dbus-daemon[1009]: [system] Activating via systemd: service name='org.freedesktop.UPower' unit='upower.service' requested by ':1.32' (uid=1000 pid=1588 comm="quickshell -p /usr/share/svoya/shell" label="unconfined")
+SOS-MARK 138.25 desktop-ready
+SOS-DIAG begin ready
+## processes
+    PID USER     ELAPSED COMMAND
+      1 root         138 /sbin/init noprompt splash ---
+    648 root         133 /usr/lib/systemd/systemd-journald
+    698 systemd+     133 /usr/lib/systemd/systemd-resolved
+    702 root         133 /usr/lib/systemd/systemd-udevd
+    746 systemd+     133 /usr/lib/systemd/systemd-oomd
+   1006 root          43 /usr/libexec/accounts-daemon
+   1007 root          43 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+   1009 message+      43 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+   1016 root          43 /usr/sbin/snapperd
+   1017 root          43 /usr/lib/systemd/systemd-logind
+   1018 root          43 /usr/libexec/udisks2/udisksd
+   1059 _chrony       43 /usr/sbin/chronyd -n -F 1
+   1061 _chrony       43 /usr/sbin/chronyd -n -F 1
+   1065 root          43 /usr/sbin/NetworkManager --no-daemon
+   1066 root          43 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+   1073 polkitd       43 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+   1140 root          42 /bin/bash /usr/lib/svoya/vm-test-agent
+   1165 root          42 /bin/bash /usr/lib/svoya/vm-test-agent
+   1167 root          42 journalctl -b -f -o short-monotonic --no-hostname --cursor-file=/run/sos-vm-test.journal-cursor
+   1341 root          12 /usr/sbin/agetty --noreset --noclear --issue-file=/etc/issue:/etc/issue.d:/run/issue.d:/usr/lib/issue.d - linux
+   1342 root          12 /usr/libexec/power-profiles-daemon
+   1375 root           7 /usr/sbin/greetd --config /etc/svoya/greetd-live.toml
+   1376 root           7 /usr/sbin/greetd --session-worker 11
+   1402 svoya          7 /usr/lib/systemd/systemd --user
+   1404 svoya          7 (sd-pam)
+   1423 svoya          7 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+   1424 svoya          7 /usr/bin/pipewire
+   1426 svoya          7 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+   1432 svoya          7 /usr/bin/mpris-proxy
+   1433 svoya          7 /usr/bin/wireplumber
+   1434 svoya          7 /usr/bin/pipewire -c filter-chain.conf
+   1435 svoya          7 start-hyprland -- --config /usr/share/svoya/hypr/hyprland.conf
+   1438 svoya          7 /usr/bin/pipewire-pulse
+   1494 svoya          6 /usr/libexec/dconf-service
+   1522 svoya          6 Hyprland --watchdog-fd 4 --config /usr/share/svoya/hypr/hyprland.conf
+   1560 svoya          5 /bin/sh -c sh -c 'command -v cliphist >/dev/null 2>&1 && exec wl-paste --type text --watch cliphist store'
+   1562 svoya          5 /bin/sh -c sh -c 'command -v cliphist >/dev/null 2>&1 && exec wl-paste --type image --watch cliphist store'
+   1563 svoya          5 wl-paste --type text --watch cliphist store
+   1566 svoya          5 wl-paste --type image --watch cliphist store
+   1568 svoya          5 /usr/libexec/hyprpolkitagent
+   1574 svoya          5 /usr/libexec/xdg-desktop-portal
+   1580 svoya          5 /usr/bin/python3 /usr/lib/svoya/jacksond
+   1582 svoya          5 /bin/bash /usr/lib/svoya/shell-run /usr/share/svoya/shell
+   1585 svoya          5 sh -c  for _ in $(seq 1 30); do     busctl --user status org.freedesktop.Notifications >/dev/null 2>&1 && break     sleep 1 done a=$(notify-send -a "$1" -i sos -t 20000 -A install="$4" "$2" "$3") || exit 0 [ "$a" = install ] && exec "$5" exit 0  sh Jackson Live session Yo, buddy! This is a live session: whatever you do is gone after a reboot. Like it? Put SOS on your disk. Install SOS /usr/bin/sos-install
+   1588 svoya          5 quickshell -p /usr/share/svoya/shell
+   1593 svoya          5 /usr/libexec/xdg-permission-store
+   1599 svoya          5 /usr/libexec/xdg-document-portal
+   1606 root           5 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+   1612 svoya          5 /usr/libexec/xdg-desktop-portal-gtk
+   1629 svoya          5 Xwayland :0 -rootless -core -listenfd 57 -listenfd 58 -displayfd 84 -wm 81
+   1653 svoya          5 /usr/libexec/gvfsd
+   1669 svoya          5 /usr/libexec/xdg-desktop-portal-hyprland
+   1687 root           4 /usr/libexec/upowerd
+   1696 svoya          4 /usr/bin/python3 -I /usr/bin/sos status --json --watch 2
+   1707 svoya          4 notify-send -a Jackson -i sos -t 20000 -A install=Install SOS Live session Yo, buddy! This is a live session: whatever you do is gone after a reboot. Like it? Put SOS on your disk.
+   1722 svoya          4 /usr/bin/systemd-inhibit --what=sleep --mode=delay --who=SOS Shell --why=Lock the screen before sleep sleep infinity
+   1723 svoya          4 /usr/bin/gdbus monitor --system --dest org.freedesktop.login1
+   1728 svoya          4 /usr/bin/sh -c bluetoothctl show 2>/dev/null; echo @connected; bluetoothctl devices Connected 2>/dev/null sh
+   1730 svoya          4 /usr/bin/nmcli monitor
+   1731 svoya          4 bluetoothctl show
+   1760 svoya          4 sleep infinity
+   1839 root           0 tail -n 70
+## sessions
+1 1000 svoya seat0 1376 user    tty7 no -
+2 1000 svoya -     1402 manager -    no -
+## failed system units
+plymouth-quit-wait.service  loaded failed failed Hold until boot process finish…
+plymouth-quit.service       loaded failed failed Terminate Plymouth Boot Screen
+plymouth-read-write.service loaded failed failed Tell Plymouth To Write Out Run…
+plymouth-start.service      loaded failed failed Show Plymouth Boot Screen
+## drm
+BOOT_IMAGE=/casper/vmlinuz boot=casper hostname=sos username=svoya locale=en_US.UTF-8 fsck.mode=skip noprompt plymouth.nolog console=ttyS0,115200 console=tty1 systemd.show_status=1 systemd.mask=serial-getty@ttyS0.service sos.vmtest=1 sysrq_always_enabled quiet splash ---
+total 0
+drwxr-xr-x  3 root root        100 Dec 20 10:09 .
+drwxr-xr-x 19 root root       4060 Dec 20 10:12 ..
+drwxr-xr-x  2 root root         80 Dec 20 10:09 by-path
+crw-rw----+ 1 root video  226,   1 Dec 20 10:12 card1
+crw-rw----+ 1 root render 226, 128 Dec 20 10:12 renderD128
+/sys/class/drm/card1-Virtual-1: connected
+/sys/class/drm/card1: virtio-pci
+## Hyprland rendering: 
+## network (NetworkManager devices, addresses, DNS, netplan)
+enp0s1:ethernet:connected:Wired connection 1
+lo:loopback:connected (externally):lo
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s1           UP             10.0.2.15/24 fec0::c1bd:4557:52bd:c52/64 fec0::cfa9:39c9:8df3:b6eb/64 fe80::1307:4d1d:6e90:f26/64 
+Global:
+Link 2 (enp0s1): 10.0.2.3
+/etc/netplan:
+total 0
+drwxr-xr-x 2 root root  50 Nov  6 13:54 .
+drwxr-xr-x 1 root root 600 Dec 20 10:11 ..
+-rw------- 1 root root 402 Nov  6 13:54 01-network-manager-all.yaml
+
+/run/NetworkManager/conf.d:
+total 0
+drwxr-xr-x 2 root root  60 Dec 20 10:11 .
+drwxr-xr-x 5 root root 140 Dec 20 10:11 ..
+-rw-r--r-- 1 root root   0 Dec 20 10:11 10-globally-managed-devices.conf
+## apparmor (user namespaces)
+apparmor.service: inactive; enabled: Y
+kernel.apparmor_restrict_unprivileged_userns = 0
+kernel.unprivileged_userns_clone = 1
+profiles loaded: 0
+/etc/apparmor.d: 153 files; bwrap-userns-restrict flatpak podman steam unprivileged_userns 
+apparmor.service - Load AppArmor profiles skipped, unmet condition check ConditionPathExists=!/rofs/etc/apparmor.d
+## identity (console welcome: /etc/update-motd.d/00-header)
+-rw-r--r-- 1 root root 123 Nov  6 13:54 /etc/lsb-release
+lrwxrwxrwx 1 root root  21 Aug 24 10:33 /etc/os-release -> ../usr/lib/os-release
+-rw-r--r-- 1 root root 751 Nov  6 13:54 /usr/lib/os-release
+/etc/lsb-release:DISTRIB_DESCRIPTION="SOS 26.10 «Первый сигнал»"
+22:[ -r /etc/lsb-release ] && . /etc/lsb-release
+24:if [ -z "$DISTRIB_DESCRIPTION" ] && [ -x /usr/bin/lsb_release ]; then
+25:	# Fall back to using the very slow lsb_release utility
+26:	DISTRIB_DESCRIPTION=$(lsb_release -s -d)
+29:printf "Welcome to %s (%s %s %s)\n" "$DISTRIB_DESCRIPTION" "$(uname -o)" "$(uname -r)" "$(uname -m)"
+Welcome to SOS 26.10 «Первый сигнал» (GNU/Linux 7.0.0-31-generic x86_64)
+## greetd
+[  125.540844] sos systemd[1]: Starting greetd.service - Greeter daemon...
+[  130.603084] sos systemd[1]: Started greetd.service - Greeter daemon.
+[  130.668738] sos greetd[1376]: pam_unix(greetd:session): session opened for user svoya(uid=1000) by svoya(uid=0)
+[  130.921895] sos greetd[1376]: gkr-pam: couldn't unlock the login keyring.
+## user svoya: warnings and errors
+[  130.914563] sos pipewire[1424]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.914580] sos pipewire[1424]: mod.rt: RTKit does not give us MaxRealtimePriority, using 1
+[  130.914810] sos pipewire[1424]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.914815] sos pipewire[1424]: mod.rt: RTKit does not give us MinNiceLevel, using 0
+[  130.915074] sos pipewire[1424]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.915088] sos pipewire[1424]: mod.rt: RTKit does not give us RTTimeUSecMax, using -1
+[  130.949802] sos pipewire-pulse[1438]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.949860] sos pipewire-pulse[1438]: mod.rt: RTKit does not give us MaxRealtimePriority, using 1
+[  130.950110] sos pipewire-pulse[1438]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.950116] sos pipewire-pulse[1438]: mod.rt: RTKit does not give us MinNiceLevel, using 0
+[  130.950310] sos pipewire-pulse[1438]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.950316] sos pipewire-pulse[1438]: mod.rt: RTKit does not give us RTTimeUSecMax, using -1
+[  130.955584] sos wireplumber[1433]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.955592] sos wireplumber[1433]: mod.rt: RTKit does not give us MaxRealtimePriority, using 1
+[  130.955851] sos wireplumber[1433]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.955857] sos wireplumber[1433]: mod.rt: RTKit does not give us MinNiceLevel, using 0
+[  130.956090] sos wireplumber[1433]: mod.rt: RTKit error: org.freedesktop.DBus.Error.ServiceUnknown
+[  130.956096] sos wireplumber[1433]: mod.rt: RTKit does not give us RTTimeUSecMax, using -1
+[  130.971948] sos wireplumber[1433]: m-snapd-permission-prompting: <WpAudioPermissionPrompting:0x63de13a10970> Failed to connect to snapd: No such file or directory
+[  131.125741] sos wireplumber[1433]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+[  131.129263] sos wireplumber[1433]: spa.bluez5: BlueZ system service is not available
+[  132.867534] sos xdg-desktop-portal-gtk[1612]: AT-SPI: Error retrieving accessibility bus address: org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files
+[  133.028866] sos /usr/libexec/xdg-desktop-portal[1574]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.RealtimeKit1 was not provided by any .service files
+[  133.029215] sos /usr/libexec/xdg-desktop-portal[1574]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.RealtimeKit1 was not provided by any .service files
+[  133.029502] sos /usr/libexec/xdg-desktop-portal[1574]: Failed to load RealtimeKit property: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.RealtimeKit1 was not provided by any .service files
+## /home/svoya/.local/state/svoya/session.log (tail)
+2026-12-20T10:12:07Z theme: ok paper (sun)
+2026-12-20T10:12:07Z environment: ok WAYLAND_DISPLAY HYPRLAND_INSTANCE_SIGNATURE XDG_CURRENT_DESKTOP DISPLAY LANG
+2026-12-20T10:12:07Z jacksond: ok 
+2026-12-20T10:12:07Z shell: ok /usr/share/svoya/shell
+2026-12-20T10:12:07Z first-run: ok skipped (live session)
+2026-12-20T10:12:07Z skills: ok /home/svoya/.local/share/svoya/jackson/skills
+## /run/user/1000/sos-shell.log (tail)
+== 2026-12-20T10:12:07+00:00 quickshell -p /usr/share/svoya/shell
+  INFO: Launching config: "/usr/share/svoya/shell/shell.qml"
+  INFO: Shell ID: "8c389016dbc96c03c71f677019a4a1db" Path ID "8c389016dbc96c03c71f677019a4a1db"
+  INFO: Saving logs to "/run/user/1000/quickshell/by-id/4817o9cqt/log.qslog"
+libEGL warning: egl: failed to create dri2 screen
+libEGL warning: egl: failed to create dri2 screen
+  INFO: Configuration Loaded
+  WARN qt.qpa.services: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'sos.shell'")
+  WARN qt.qpa.services: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'sos.shell'")
+## /home/svoya/.local/state/svoya/hyprland.log (843 lines: renderer, errors, the end)
+== SOS session 2026-12-20T10:12:06+00:00 (config /usr/share/svoya/hypr/hyprland.conf)
+DEBUG ]: User-specified config location: '/usr/share/svoya/hypr/hyprland.conf'
+Welcome to Hyprland!
+67:DEBUG from aquamarine ]: [libseat] [libseat/libseat.c:76] Backend 'seatd' failed to open seat, skipping
+69:DEBUG from aquamarine ]: drm: Enumerated device /sys/devices/pci0000:00/0000:00:02.0/drm/card1
+71:DEBUG from aquamarine ]: drm: Found 1 GPUs
+72:DEBUG from aquamarine ]: drm: Starting backend for /dev/dri/card1, with driver virtio_gpu
+73:DEBUG from aquamarine ]: drm: Registered gpu /dev/dri/card1
+74:DEBUG from aquamarine ]: drm: Atomic supported, using atomic for modesetting
+75:DEBUG from aquamarine ]: drm: drmProps.supportsAsyncCommit: false
+76:DEBUG from aquamarine ]: drm: drmProps.supportsAddFb2Modifiers: false
+77:DEBUG from aquamarine ]: drm: drmProps.supportsTimelines: true
+78:DEBUG from aquamarine ]: drm: found 1 CRTCs
+79:DEBUG from aquamarine ]: drm: found 1 planes
+80:DEBUG from aquamarine ]: drm: Plane 34 has type 1
+81:DEBUG from aquamarine ]: drm: Plane 34 has 1 formats
+82:DEBUG from aquamarine ]: drm: Basic init pass for gpu /dev/dri/card1
+83:DEBUG from aquamarine ]: drm: Scanning connectors for /dev/dri/card1
+84:DEBUG from aquamarine ]: drm: Scanning connector id 39
+85:DEBUG from aquamarine ]: drm: Initializing connector id 39
+86:DEBUG from aquamarine ]: drm: Connector gets name Virtual-1
+87:DEBUG from aquamarine ]: drm: Connector 39 connection state: 1
+88:DEBUG from aquamarine ]: drm: Rechecking CRTCs
+89:DEBUG from aquamarine ]: drm: Skipping connector Virtual-1, has crtc 38 and is connected
+90:DEBUG from aquamarine ]: drm: slot 0 crtc 38 taken by Virtual-1, skipping
+91:DEBUG from aquamarine ]: drm: Connector Virtual-1 connected
+92:DEBUG from aquamarine ]: drm: Connecting connector Virtual-1, CRTC ID 38
+93:DEBUG from aquamarine ]: drm: Dumping detected modes:
+94:DEBUG from aquamarine ]: drm: Mode 0: 1440x900@75.00Hz  (preferred)
+95:DEBUG from aquamarine ]: drm: Mode 1: 5120x2160@50.00Hz 
+96:DEBUG from aquamarine ]: drm: Mode 2: 4096x2160@50.00Hz 
+97:DEBUG from aquamarine ]: drm: Mode 3: 3840x2160@60.00Hz 
+98:DEBUG from aquamarine ]: drm: Mode 4: 3840x2160@59.94Hz 
+99:DEBUG from aquamarine ]: drm: Mode 5: 3840x2160@50.00Hz 
+100:DEBUG from aquamarine ]: drm: Mode 6: 1920x1440@60.00Hz 
+101:DEBUG from aquamarine ]: drm: Mode 7: 2560x1080@50.00Hz 
+102:DEBUG from aquamarine ]: drm: Mode 8: 1856x1392@59.99Hz 
+103:DEBUG from aquamarine ]: drm: Mode 9: 1792x1344@60.00Hz 
+104:DEBUG from aquamarine ]: drm: Mode 10: 2048x1152@60.00Hz 
+105:DEBUG from aquamarine ]: drm: Mode 11: 1920x1200@59.88Hz 
+106:DEBUG from aquamarine ]: drm: Mode 12: 1920x1080@60.00Hz 
+107:DEBUG from aquamarine ]: drm: Mode 13: 1920x1080@50.00Hz 
+108:DEBUG from aquamarine ]: drm: Mode 14: 1600x1200@60.00Hz 
+109:DEBUG from aquamarine ]: drm: Mode 15: 1680x1050@59.95Hz 
+110:DEBUG from aquamarine ]: drm: Mode 16: 1400x1050@59.98Hz 
+111:DEBUG from aquamarine ]: drm: Mode 17: 1280x1024@60.02Hz 
+112:DEBUG from aquamarine ]: drm: Mode 18: 1440x900@59.89Hz 
+113:DEBUG from aquamarine ]: drm: Mode 19: 1280x960@60.00Hz 
+114:DEBUG from aquamarine ]: drm: Mode 20: 1360x768@60.02Hz 
+115:DEBUG from aquamarine ]: drm: Mode 21: 1280x768@59.87Hz 
+116:DEBUG from aquamarine ]: drm: Mode 22: 1024x768@60.00Hz 
+117:DEBUG from aquamarine ]: drm: Mode 23: 800x600@60.32Hz 
+118:DEBUG from aquamarine ]: drm: Mode 24: 640x480@60.00Hz 
+119:DEBUG from aquamarine ]: drm: Mode 25: 640x480@59.94Hz 
+120:DEBUG from aquamarine ]: drm: Physical size [Vector2D: x: 360, y: 220] (mm)
+121:DEBUG from aquamarine ]: drm: Description Red Hat, Inc. QEMU Monitor  (Virtual-1)
+122:DEBUG from aquamarine ]: drm: connector Virtual-1 crtc is incapable of vrr: props.vrr_capable -> 0, crtc->props.vrr_enabled -> 25
+123:DEBUG from aquamarine ]: drm: Explicit sync supported
+124:DEBUG from aquamarine ]: drm: connector Virtual-1 crtc doesn't support CTM
+125:DEBUG from aquamarine ]: drm: connector Virtual-1 crtc doesn't support HDR (0)
+126:DEBUG from aquamarine ]: drm: connector Virtual-1 crtc doesn't support Colorspace (0)
+127:DEBUG from aquamarine ]: drm: gpu /dev/dri/card1 becomes primary drm
+131:ERR from aquamarine ]: Wayland backend cannot start: wl_display_connect failed (is a wayland compositor running?)
+DEBUG ]: Forcing an unmap of a LS that did a straight destroy!
+DEBUG ]: LayerSurface 5e82050aea90 unmapped
+DEBUG ]: [hookSystem] New hook event registered: closeLayer
+DEBUG ]: renderer: making a snapshot of 5e8205b6e030
+DEBUG ]: Framebuffer created, status 36053
+DEBUG ]: Framebuffer created, status 36053
+DEBUG ]: Framebuffer created, status 36053
+DEBUG ]: Framebuffer created, status 36053
+DEBUG ]: [CPrimarySelectionProtocol] CPrimarySelectionProtocol::updateSelection: cannot send selection to a client without a data_device
+DEBUG ]: CWLSurface 5e8203bde1d0 called destroy()
+DEBUG ]: Cleanup: destroyed a layersurface
+DEBUG ]: Framebuffer created, status 36053
+DEBUG ]: Framebuffer created, status 36053
+DEBUG ]: Framebuffer created, status 36053
+DEBUG ]: cursorImage request: shape 1 -> default
+DEBUG ]: CConfigManager: file /home/svoya/.config/hypr/svoya-shell.conf modified, reloading
+DEBUG ]: Using config: /usr/share/svoya/hypr/hyprland.conf
+DEBUG ]: ApplyConfigToKeyboard for "power-button", hasconfig: 0
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: ApplyConfigToKeyboard for "at-translated-set-2-keyboard", hasconfig: 0
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: Applied config to mouse qemu-qemu-usb-tablet, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse-1, sens 0.00
+WARN ]: No rule found for Virtual-1, trying to use the first.
+DEBUG ]: Applying monitor rule for Virtual-1
+DEBUG ]: Monitor Virtual-1: requested preferred, using preferred mode 1440x900@75.00Hz
+DEBUG ]: output Virtual-1 succeeded basic test on format DRM_FORMAT_XRGB8888
+DEBUG from aquamarine ]: drm: Modesetting Virtual-1 with 1440x900@75.00Hz
+[1;32## /run/user/1000/hypr/dd220efe7b1e292415bd0ea7161f63df9c95bfd3_1797761526_252754017/hyprland.log (renderer, errors, config, exec)
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: ApplyConfigToKeyboard for "at-translated-set-2-keyboard", hasconfig: 0
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: Applied config to mouse qemu-qemu-usb-tablet, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse-1, sens 0.00
+WARN ]: No rule found for Virtual-1, trying to use the first.
+ERR ]: Couldn't commit output named Virtual-1
+WARN ]: FIXME: color management protocol is enabled and outputs changed, check preferred image description changes
+WARN ]: No rule found for Virtual-1, trying to use the first.
+ERR ]: CConfigWatcher: got an event for wd 1 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 2 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 3 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 4 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 5 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 6 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 7 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 8 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 9 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 10 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 11 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 12 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 13 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 14 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 15 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 16 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 17 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 18 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 19 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 20 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 21 which we don't have?!
+DEBUG ]: CConfigManager: file /home/svoya/.config/hypr/svoya-shell.conf modified, reloading
+DEBUG ]: Using config: /usr/share/svoya/hypr/hyprland.conf
+DEBUG ]: ApplyConfigToKeyboard for "power-button", hasconfig: 0
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: ApplyConfigToKeyboard for "at-translated-set-2-keyboard", hasconfig: 0
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: Applied config to mouse qemu-qemu-usb-tablet, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse-1, sens 0.00
+WARN ]: No rule found for Virtual-1, trying to use the first.
+WARN ]: FIXME: color management protocol is enabled and outputs changed, check preferred image description changes
+WARN ]: No rule found for Virtual-1, trying to use the first.
+ERR ]: CConfigWatcher: got an event for wd 22 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 23 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 25 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 26 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 27 which we don't have?!
+ERR ]: CConfigWatcher: got an event for wd 28 which we don't have?!
+DEBUG ]: Using config: /usr/share/svoya/hypr/hyprland.conf
+DEBUG ]: ApplyConfigToKeyboard for "power-button", hasconfig: 0
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: ApplyConfigToKeyboard for "at-translated-set-2-keyboard", hasconfig: 0
+DEBUG ]: Not applying config to keyboard, it did not change.
+DEBUG ]: Applied config to mouse qemu-qemu-usb-tablet, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse, sens 0.00
+DEBUG ]: Applied config to mouse virtualps/2-vmware-vmmouse-1, sens 0.00
+WARN ]: No rule found for Virtual-1, trying to use the first.
+ERR ]: Couldn't commit output named Virtual-1
+WARN ]: FIXME: color management protocol is enabled and outputs changed, check preferred image description changes
+SOS-DIAG end ready
+[  171.196535] sudo[1950]:    svoya : TTY=pts/0 ; PWD=/home/svoya ; USER=root ; COMMAND=/usr/bin/debconf-set-selections
+[  171.197531] sudo[1950]: pam_unix(sudo:session): session opened for user root(uid=0) by svoya(uid=1000)
+[  171.257797] sudo[1956]:    svoya : TTY=pts/0 ; PWD=/home/svoya ; USER=root ; COMMAND=/usr/bin/debconf-set-selections
+[  171.258255] sudo[1956]: pam_unix(sudo:session): session opened for user root(uid=0) by svoya(uid=1000)
+[  171.417920] pkexec[1963]: pam_unix(polkit-1:session): session opened for user root(uid=0) by svoya(uid=1000)
+[  171.420145] pkexec[1963]: svoya: Executing command [USER=root] [TTY=/dev/pts/0] [CWD=/home/svoya] [COMMAND=/usr/bin/sos modules add gaming --yes --root-only]
+[  225.452109] NetworkManager[6053]: <info>  [1797761620.1573] failed to open /run/network/ifstate
+[  227.372989] sos-vm-test[6185]: SOS-STEP games-ready
+[  287.404943] sos-vm-test-steam[6208]: /usr/share/applications/steam.desktop:Exec=/usr/games/steam %U
+[  287.404964] sos-vm-test-steam[6208]: /usr/share/applications/steam.desktop:Name=Install Steam
+[  287.404968] sos-vm-test-steam[6208]: /usr/local/share/applications/steam.desktop:Exec=/usr/games/steam %U
+[  287.404973] sos-vm-test-steam[6208]: /usr/local/share/applications/steam.desktop:Name=Steam
+[  287.407532] sos-vm-test[6209]: SOS-STEP tools-shown
+[  320.118944] steam[6534]: [2026-12-20 10:15:14] Startup - Steam Client launched with: '/home/svoya/.steam/debian-installation/ubuntu12_32/steam' '-srt-logger-opened' '-nominidumps' '-nobreakpad'
+[  320.124383] steam[6534]: [2026-12-20 10:15:14] Process started with command-line: '/home/svoya/.steam/debian-installation/ubuntu12_32/steam' '-child-update-ui' '-child-update-ui-socket' '8' '-srt-logger-opened' '-nominidumps' '-nobreakpad'
+[  320.130584] steam[6534]: [2026-12-20 10:15:14] Failed to load cached hosts file (File 'update_hosts_cached.vdf' not found), using defaults
+[  320.130966] steam[6534]: ILocalize::AddFile() failed to load file "public/steambootstrapper_english.txt".
+[  320.131104] steam[6534]: [2026-12-20 10:15:14] Unable to read and verify install manifest /home/svoya/.steam/debian-installation/package/steam_client_ubuntu12.installed
+[  326.192642] steam[6534]: [2026-12-20 10:15:20] Saving metrics to disk (/home/svoya/.steam/debian-installation/package/steam_client_metrics.bin)
+[  326.192826] steam[6534]: [2026-12-20 10:15:20] uninstalled manifest found in /home/svoya/.steam/debian-installation/package/steam_client_ubuntu12 (1).
+[  352.429408] steam[6534]: (zenity:6653): Gtk-WARNING **: 10:15:47.132: Unable to acquire the address of the accessibility bus: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files. If you are attempting to run GTK without a11y support, GTK_A11Y should be set to 'none'.
+[  352.536030] steam[6534]: MESA-EGL: warning: egl: failed to create dri2 screen
+[  352.540026] steam[6534]: MESA-EGL: warning: egl: failed to create dri2 screen
+[  353.182256] steam[6534]: (zenity:6830): Gtk-WARNING **: 10:15:47.887: Unable to acquire the address of the accessibility bus: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files. If you are attempting to run GTK without a11y support, GTK_A11Y should be set to 'none'.
+[  353.239781] steam[6534]: MESA-EGL: warning: egl: failed to create dri2 screen
+[  353.243355] steam[6534]: MESA-EGL: warning: egl: failed to create dri2 screen
+[  355.434535] steam[6534]: [2026-12-20 10:15:50] Startup - Steam Client launched with: '/home/svoya/.steam/debian-installation/ubuntu12_32/steam' '-srt-logger-opened' '-nominidumps' '-nobreakpad'
+[  355.440059] steam[6534]: [2026-12-20 10:15:50] Process started with command-line: '/home/svoya/.steam/debian-installation/ubuntu12_32/steam' '-child-update-ui' '-child-update-ui-socket' '8' '-srt-logger-opened' '-nominidumps' '-nobreakpad'
+[  355.449675] steam[6534]: [2026-12-20 10:15:50] Loading cached metrics from disk (/home/svoya/.steam/debian-installation/package/steam_client_metrics.bin)
+[  355.449778] steam[6534]: [2026-12-20 10:15:50] Failed to load cached hosts file (File 'update_hosts_cached.vdf' not found), using defaults
+[  355.450514] steam[6534]: [2026-12-20 10:15:50] Unable to read and verify install manifest /home/svoya/.steam/debian-installation/package/steam_client_steamrt64.installed
+[  355.450584] steam[6534]: [2026-12-20 10:15:50] Error: Steam needs 250MB of free disk space to update.
+[  355.450695] steam[6534]: [2026-12-20 10:15:50] Error: Steam needs to be online to update. Please confirm your network connection and try again.
+[  356.533090] steam[6534]: ../tier0/threadtools.cpp (3807) : Assertion Failed: Illegal termination of worker thread 'Thread(0x0x622f62c0/0x0xf0f06b'
+[  356.533090] steam[6534]: ../tier0/threadtools.cpp (3807) : Assertion Failed: Illegal termination of worker thread 'Thread(0x0x622f62c0/0x0xf0f06b'
